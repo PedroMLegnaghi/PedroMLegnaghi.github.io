@@ -1,53 +1,389 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Início - Pedro Muller Legnaghi, Programador</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nossa viagem ao Rio</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Roteiro da viagem em família ao Rio de Janeiro.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a22);--ink:light-dark(#10222c,#eaf2f5);--mut:light-dark(#4b5f6a,#a9bcc6);--mar:light-dark(#075b85,#0a4a6b);--link:light-dark(#075b85,#7cc8ef);--areia:light-dark(#fbedcb,#1d2f38);--sol:#ff7a2f;--linha:light-dark(#d9e2e6,#27404c);--agua:light-dark(#a9dbe8,#123c50);--terra:light-dark(#fbf3df,#26404a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:118px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0 0 .7em}a{color:var(--link)}svg{display:block;width:100%}
+.w{max-width:1040px;margin:0 auto;padding-inline:18px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--linha)}
+nav .w{padding-inline:8px}
+nav .r{display:flex}
+nav a{flex:1;text-align:center;text-decoration:none;color:var(--ink);min-height:44px;display:grid;place-content:center;font-weight:600;font-size:15px;border-radius:10px;line-height:1.15}
+nav .d a{font-size:13px;color:var(--mut);min-height:50px}nav .d b{display:block;font:700 19px/1 Gabarito,sans-serif;color:var(--ink)}
+nav a[aria-current]{background:var(--mar);color:#fff}nav a[aria-current] b{color:#fff}
+nav .r+.r{margin-bottom:4px}
+.calc{height:26px;background:#fff}
+.hero{position:relative}.hero svg.cena,.hero .foto{height:auto;aspect-ratio:16/10.5;max-height:460px}
+.hero .t{background:var(--mar);color:#fff;padding:22px 0 26px}
+.hero h1{font-size:clamp(36px,9vw,54px);font-weight:800}.hero p{margin:.5em 0 0;max-width:60ch}
+.dias{list-style:none;padding:0;margin:18px 0 34px}
+.dias a{display:grid;grid-template-columns:62px 1fr 20px;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--linha);text-decoration:none;color:inherit}
+.dias .n{text-align:center;color:var(--mut);font-size:14px;line-height:1.1}.dias .n b{display:block;font:800 34px/1 Gabarito,sans-serif;color:var(--link)}
+.dias h3{font-size:20px}.dias p{margin:.2em 0 0;color:var(--mut);font-size:15.5px;line-height:1.4}
+.hoje{background:var(--sol);color:#231000;border-radius:99px;padding:1px 9px;font-size:13px;font-weight:700;margin-left:6px;vertical-align:middle}
+.sec{padding:30px 0}.sec h2{font-size:28px;margin-bottom:12px}
+.areia{background:var(--areia)}
+.info{display:grid;gap:22px}.info h3{font-size:19px;margin-bottom:4px}.info p{margin:0 0 .5em}
+@media(min-width:760px){.info{grid-template-columns:repeat(3,minmax(0,1fr))}.dias{columns:1}}
+.cab{background:var(--mar);color:#fff;padding:24px 0}.cab p{margin:.5em 0 0;max-width:62ch}.cab h1{font-size:clamp(30px,8vw,44px)}.cab .q{font-weight:600;margin:0 0 .3em}
+.mapa{border-radius:14px;overflow:hidden;border:1px solid var(--linha);background:var(--agua)}
+.mapa text{font-family:Figtree,sans-serif}.mapa a{cursor:pointer}[hidden]{display:none!important}
+.leg{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15.5px}
+.leg a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:7px;min-height:34px}
+.pin{flex:none;width:25px;height:25px;border-radius:50%;background:var(--sol);color:#231000;display:grid;place-content:center;font:700 14px/1 Gabarito,sans-serif}
+.pin.a{background:#10222c;color:#fff}
+.mp{display:grid;gap:14px;padding:22px 0 8px}
+@media(min-width:900px){.mp{grid-template-columns:3fr 2fr;gap:28px;align-items:center}.leg{flex-direction:column}}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 16px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;background:var(--mar);color:#fff;border:0}
+.bt.s{background:transparent;color:var(--link);box-shadow:inset 0 0 0 2px var(--link)}
+.bts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.par{padding:26px 0;border-top:1px solid var(--linha)}
+.par>.h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.hora{font:800 26px/1 Gabarito,sans-serif;color:var(--link);font-variant-numeric:tabular-nums}
+.par h2{font-size:25px;margin-bottom:8px}.par.m{padding:17px 0}.par.m h2{font-size:19px;margin-bottom:3px}.par.m .hora{font-size:20px}.par.m p{margin:0}
+.par .pin{align-self:center}
+.tag{font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--areia);box-shadow:inset 0 0 0 1px var(--linha)}
+.desl{display:flex;gap:9px;color:var(--mut);font-size:16px;line-height:1.4;margin:0 0 12px}.desl svg{flex:none;width:22px;height:22px;margin-top:1px}.par.m .desl{margin:6px 0 0}
+.foto{border-radius:14px;overflow:hidden;margin:0 0 14px;aspect-ratio:16/9;background:var(--agua)}.foto{position:relative}.foto[hidden]{display:none}.foto img{position:absolute;inset:0}.foto svg,.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.cred{font-size:13px;color:var(--mut);margin:-8px 0 12px;overflow-wrap:anywhere}.hero .cred{margin:0;padding:4px 18px}
+.gm{border:0;width:100%;display:block;height:min(68vh,440px);background:var(--agua)}.gx{border-radius:14px;overflow:hidden;border:1px solid var(--linha);margin:0 0 16px}.gx .gm{height:320px}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{flex:1;min-height:46px;border-radius:12px;border:2px solid var(--link);background:none;color:var(--link);font-weight:700;font-size:16px}.tabs button[aria-pressed=true]{background:var(--mar);border-color:var(--mar);color:#fff}
+.leg button{background:none;border:0;padding:0 6px 0 0;border-radius:99px;display:flex;align-items:center;gap:7px;min-height:40px;font-size:15.5px;text-align:start}.leg button[aria-pressed=true]{background:var(--areia);box-shadow:0 0 0 2px var(--sol);padding-right:12px;font-weight:700}
+.hist{background:var(--areia);border-radius:14px;padding:18px 18px 12px}.hist h3{font-size:19px;margin-bottom:8px}
+details summary{cursor:pointer;font-weight:700;color:var(--link);min-height:44px;display:flex;align-items:center;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 0 0 9px}details[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.lk{display:flex;min-height:44px;align-items:center;font-weight:600;line-height:1.3}
+@media(min-width:900px){.par.g{display:grid;grid-template-columns:3fr 2fr;column-gap:32px;align-items:start}.par.g>.h{grid-column:1/-1}.hist{position:sticky;top:122px}}
+.pn{display:flex;justify-content:space-between;gap:10px;padding:22px 0 40px;border-top:1px solid var(--linha)}
+.era{padding:22px 0;border-bottom:1px solid var(--linha);display:grid;gap:4px 28px}
+.era .a{font:800 24px/1.1 Gabarito,sans-serif;color:var(--link)}.era h3{font-size:21px;margin-bottom:6px}
+.era ul{list-style:none;padding:0;margin:4px 0 0}.era li{margin:0}
+@media(min-width:760px){.era{grid-template-columns:190px 1fr}}
+.dic{display:grid;gap:26px 40px;padding-block:26px 40px}@media(min-width:760px){.dic{grid-template-columns:1fr 1fr}}
+.dic h2{font-size:24px;margin-bottom:8px}.dic ul{margin:0;padding-left:1.15em}.dic li{margin-bottom:.5em}
+.vid{list-style:none;padding:0;margin:8px 0 40px}.vid a{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--linha);color:inherit;text-decoration:none}
+.vid i{width:52px;height:38px;border-radius:9px;background:var(--mar);display:grid;place-content:center}.vid i::after{content:"";border:solid transparent;border-width:8px 0 8px 14px;border-left-color:#fff;margin-left:3px}
+.vid b{display:block;line-height:1.3}.vid span span{color:var(--mut);font-size:15px}
+footer{background:var(--areia);padding:20px 0 30px;font-size:15px;color:var(--mut)}footer p{margin:0}
+</style></head><body>
+<nav aria-label="Navegação"><div class="w"><div class="r" id="n1"></div><div class="r d" id="n2"></div></div></nav>
+<main id="app"></main>
+<footer><div class="w"><p>Os tempos de deslocamento são estimativas e mudam com o trânsito. Antes de sair, confira a rota no Google Maps e o horário do lugar.</p></div></footer>
+<script>
+{
+const LAND="M20560 14410l50 -252 76 -159 -45 -202 580 -204 13 -61 250 61 174 -90 34 -62 -76 -20 -13 -29 -6 -220 -109 -3 -78 51 -148 -9 -15 -187 23 -241 -39 -99 -76 18 -31 -20 -53 -229 -49 -8 -64 29 -154 24 -29 -14 -74 -157 52 -180 57 -97 222 -327 43 -34 284 -54 11 58 560 71 138 55 190 315 -11 65 19 24 37 4 316 -126 15 -63 -25 -119 -83 -67 -55 3 -31 -27 -8 -38 -133 -128 24 -42 21 -4 153 98 71 -1 7 -65 -34 -3 -33 -60 -63 6 0 -66 -103 -82 -21 15 -55 -27 -124 0 -252 -108 -262 -72 2 -28 145 -87 191 -189 27 -56 145 -160 91 -44 134 -105 106 -33 81 -89 142 8 16 43 -34 57 -14 129 50 36 44 64 59 3 24 73 -1 173 -88 184 5 21 33 9 13 44 -23 182 -20 50 31 179 -36 62 30 14 92 -52 39 -172 1 -93 -15 -26 22 -20 10 -80 36 -56 -23 -18 24 -21 -5 -21 -37 -11 28 -35 -34 -56 -12 -251 -21 -94 -1 -24 54 -68 -132 -43 52 -102 153 -37 -50 -45 17 -36 89 51 32 -6 -44 -148 -57 -76 8 -29 21 -9 123 89 62 23 8 -197 26 -111 195 -175 118 -141 81 -134 -11 -70 94 -74 140 -241 35 -90 -2 -137 -171 146 -140 12 -42 -79 36 -135 75 -62 0 -136 79 -158 -2 -56 31 -56 25 -25 44 3 165 -129 69 14 95 -16 41 -78 4 -48 -78 -314 19 -95 100 -158 111 -98 -54 -103 -128 31 -25 -45 64 -77 -45 -82 -39 -17 -54 -117 97 -50 6 -86 40 -149 66 -118 68 -59 203 -132 230 -99 48 -144 78 -42 37 65 25 4 77 -25 113 -126 229 -19 160 -57 751 -704 260 -400 42 -95 105 -100 0 15116 -25 -55 -33 -24 -95 12 -41 -27 -16 -27 12 -42 -312 -74 -917 -107 -329 -55 -618 -38 -72 31 -45 103 -199 64 -26 -42 16 -57 48 -8 5 -47 52 -2 15 -50 -59 -78 -98 -56 -148 5 -160 137 -109 23 -134 -2 -34 -17 31 -78 -25 -32 -206 36 -208 10 -50 -78 -7 -43 22 -77 -141 24 -53 -42 -58 22 -70 -12 -7 -54 30 -33 110 -15 122 -58 -48 -264 -66 -112 -84 -95 -26 -14 -108 42 -105 22 -36 -9 -82 30 -169 -7 -78 -36 14 -112 27 -48 -39 -19 -18 -22 8 -19 54 -11 37 -30 141 -2 202 -172 -49 -80 42 -148 -60 -115 -53 -60 -103 -26 -44 48 -98 36 -72 59 -134 13 -27 24 -85 -22 -557 92 -188 6 -83 -20 -25 -22 -46 20 -249 -72 9 -56 52 -29 142 -11 32 41 104 21 146 -72 307 -206 69 -102 -88 -100 -19 -89 9 -37 49 -53 321 -132 22 -58 -3 -36 -69 -27 -3 -18 4 -34 52 -28 -3 -69 -131 -94 3 -58 86 -84 -102 -84 9 -90 54 -47 271 -67 101 0 38 17 26 41 3 148 -28 151 106 156 88 81 -15 119 64 137 73 18 106 -65 4 -25 -61 -66 103 -87 9 -79 32 13 21 51 73 -25 138 136 -133 201 -69 33 -23 56 74 148 119 137 76 -16 111 -101 63 -17 59 55 12 97 29 10 -2 -121 19 -56 47 -43 72 -17 59 41 1 190 86 9 186 -61 159 -107 93 -121 149 -112 97 -283 101 -198 93 -259 16 -119 -48 -44 -7 -96 67 -34 29 -60 -19 -288 -25 -109 -38 -28 -7 -93 -35 16 -56 -68 -22 50 -149 -60 -8 30 -36 -44 -87 -7 -25 -53 -109 102 -116 -21 -67 30 -201 18 12 -49 -31 -14 -123 25 -35 59 -43 2 -51 -26 -212 12 -22 -62 -32 -14 6 -68 69 -62 48 -10 25 -91 -35 -108 -313 -452 -83 -88 -167 -120 -59 -24 -90 7 -112 91 -102 30 -234 -69 -125 23 -68 48 -41 58 17 153 -19 25 -33 12 -155 -32 -101 2 -86 35 -52 72 -16 77 74 77 -29 51 -135 59 -27 -25 22 -86 -21 -80 88 -46 -8 -42 -228 -107 -112 -122 -32 -73 -106 -73 -75 -103zM26706 4092l-16 62 -38 27 -118 -13 -58 -31 -47 -54 -47 1 -45 -42 -76 23 -81 -23 -59 -93 -31 -17 -58 -21 -105 26 -47 -31 -86 -261 18 -38 4 -102 -12 -140 -154 -422 10 -20 51 -5 14 -143 24 -55 122 -127 46 -111 99 6 106 -28 58 -50 49 -15 162 -134 321 -200 -6 2031zM26695 19957l-10 -68 27 -23 0 97 -17 -6zM24971 22793l70 -57 405 -184 71 45 167 -34 22 123 -113 145 -253 96 -155 34 -186 -73 -28 -95zM23544 6937l14 -22 108 -33 74 -104 39 -84 51 -198 0 -60 69 -31 23 -63 228 -84 131 -279 42 -46 67 -10 55 25 112 96 27 91 -15 90 -28 0 -77 73 -60 15 -57 -14 -45 28 -28 71 25 106 -42 -20 -51 26 -20 67 -85 88 -106 52 -145 135 -17 51 -65 67 -83 33 -74 -13 -67 -53zM23896 2896l9 -36 39 3 51 -38 41 36 -52 13 -61 58 -27 -36zM23777 2994l68 -58 18 0 -25 49 -51 29 -10 -20zM23737 288l50 -39 18 40 -46 38 -22 -39zM22620 741l78 -77 187 3 88 -50 32 -100 -6 -199 -27 -108 -59 -121 65 -89 260 0 54 194 27 35 -30 47 39 64 49 37 51 -18 -6 -34 98 -48 22 37 117 29 34 -8 12 23 -6 107 24 44 -25 25 -36 -7 -39 49 -85 27 -59 70 -7 38 31 19 -24 41 -52 -22 -71 29 -26 64 -129 149 -59 -8 -90 -45 -76 -3 -13 28 -45 -15 -1 -27 -110 -80 -141 -52 -46 -48zM23447 19729l4 -70 148 -129 133 3 14 147 -61 34 -29 -24 -163 66 -46 -27zM23353 8787l62 -168 172 -57 30 60 19 2 -26 87 -65 82 -140 44 -52 -50zM23481 3140l5 -47 109 -24 -18 42 -52 22 37 65 -35 6 -46 -64zM22517 7356l57 -114 70 -52 91 0 61 -33 92 -118 188 80 100 0 72 100 44 21 43 97 32 23 48 -8 25 52 72 73 -27 132 -53 77 -18 76 11 65 -49 90 16 73 -64 -20 -77 45 15 38 -37 26 -39 -30 -84 -10 -37 -24 -148 -267 -73 -71 30 -37 -70 -120 -35 -35 -38 -6 -44 7 -21 26 -62 -35 -91 -121zM23342 3130l42 -16 8 -25 66 -52 3 -30 36 11 8 32 -48 21 -8 36 -32 7 -1 34 -32 27 -42 -45zM23304 1693l38 -5 11 -31 23 -7 40 7 38 25 30 77 -50 -16 -56 34 -74 -84zM23157 8725l48 -71 24 1 20 30 -68 57 -24 -17zM22846 4319l30 -96 -2 -56 99 4 83 -82 44 -88 30 3 70 80 -130 103 -72 -1 -59 104 -93 29zM22680 3639l193 -69 37 92 -83 56 -116 13 -31 -92zM22403 19212l7 -28 96 -10 53 52 -54 15 -40 -27 -62 -2zM22380 9426l47 -33 61 -13 -17 76 -90 -6 -1 -24zM22345 915l68 -30 13 33 -63 42 -18 -45zM21066 10563l115 -206 153 -192 88 2 109 95 -40 -79 26 -54 136 -82 0 -34 69 -98 148 -44 23 51 60 24 279 -45 32 -36 106 -33 31 29 -202 503 -55 12 -600 -107 -17 17 -18 129 -40 62 -194 145 -188 29 -21 -88zM22142 4384l37 -103 32 -19 88 -18 88 15 8 62 -19 45 -73 77 -161 -59zM21632 11452l248 -28 327 68 35 15 30 65 -39 98 -128 57 -227 -122 -62 28 0 37 -65 3 -119 -221zM21853 3636l57 -24 23 11 63 -53 22 55 -31 43 -78 8 -25 38 -3 -45 -28 -33zM21715 4598l80 -134 75 -19 30 48 -61 55 -36 156 -43 8 -45 -114zM21745 3840l34 -62 23 4 54 119 -93 29 -18 -90zM20412 2283l50 -20 64 36 -30 31 -39 6 -45 -53zM20111 1611l55 -28 48 0 12 55 43 -3 30 -30 23 24 -1 29 28 7 -7 24 -70 34 -34 -28 -2 -23 -57 24 16 -25 -13 -25 -64 14 -7 -49zM19481 17550l115 -110 106 -18 -13 41 -36 23 -98 17 -53 51 -21 -4zM19219 20673l56 -61 95 -42 29 -43 -6 -19 -87 -19 -60 -42 26 -120 106 -121 70 -27 53 8 84 -21 25 53 -22 101 -41 53 -10 44 -96 73 30 24 -20 61 -103 41 -38 34 -9 38 -22 -25 -30 35 -4 -22 -26 -3zM19385 2900l24 -14 54 15 10 45 -69 4 -19 -50zM19192 2738l53 -46 58 1 26 -26 43 -6 68 6 31 36 -85 67 -121 42 -53 -34 -20 -40zM9352 0l-126 106 -35 -47 -142 -49 -1 92 31 112 -209 -77 27 187 -74 60 -220 -114 8 49 149 177 -17 48 -146 83 -138 -136 -26 17 1 62 87 107 -14 58 -59 23 -171 -24 39 111 -2 91 -48 96 -172 192 -120 63 -69 -11 -15 46 82 119 -19 79 -65 62 -68 30 -81 223 -161 191 -67 19 101 188 81 104 92 229 -16 70 -82 66 -62 87 7 121 122 17 107 54 88 95 88 18 31 65 -23 62 -98 7 13 72 127 54 95 171 27 348 -151 459 22 27 12 96 -24 506 -73 51 615 1395 152 227 70 11 79 135 680 636 89 120 10 90 18 20 109 83 89 28 26 -14 270 133 143 47 11 59 237 67 149 163 76 252 -2 65 52 195 58 11 53 118 202 517 103 314 85 490 80 91 53 37 127 31 32 53 8 86 46 121 44 290 46 -50 149 -52 388 124 17 453 20 49 91 102 57 -27 20 -33 -30 -89 498 -161 60 146 -71 108 163 110 12 -86 -17 -35 26 -66 51 -42 156 -57 87 13 82 -20 4 -44 -111 -109 129 -119 81 -147 150 -164 557 476 -70 129 20 213 -548 630 -49 -14 -426 491 -18 57 469 1074 95 7 1276 -565 467 7 925 348 51 -37 104 -281 74 29 -105 303 199 10 39 50 88 -25 0 -45 35 -39 70 -191 679 236 -63 201 -266 49 -63 -21 -11 11 57 31 -4 36 301 109 17 -11 80 -223 -14 -48 91 -26 36 21 -16 25 -85 33 -89 250 -669 -233 -9 -53 -61 -82 -106 25 53 215 64 -25 218 298 178 156 14 31 132 101 94 32 550 -34 74 38 35 52 50 739 32 23 81 -28 201 3 -247 403 -45 19 -64 -12 -55 66 -59 10 -280 -152 -141 199 -22 -19 114 -189 -71 -54 -9 -25 -116 -47 -40 18 -55 -23 -95 10 -154 103 -55 127 -4 102 55 147 53 44 66 15 94 -39 42 -48 10 -48 -54 -153 22 -31 40 21 118 209 38 -1 7 27 -38 28 7 71 -27 128 13 98 -190 497 -66 229 -30 268 23 280 127 31 45 67 40 75 -10 154 -182 299 -230 215 -117 61 -108 3 -85 -29 -165 -98 -45 4 -100 105 -48 158 -12 171 15 67 86 55 25 -16 237 79 7 37 468 214 33 -41 109 53 144 -111 31 -98 244 -210 59 -4 69 25 53 -47 -59 -163 154 -244 99 -28 258 39 56 -44 -2 -173 388 -266 33 15 70 -19 73 12 10 35 -37 51 56 40 27 66 -97 119 -129 33 -85 -12 -118 134 8 78 70 312 261 105 48 62 30 -10 37 50 -15 69 60 72 -31 52 -86 43 -90 -13 -119 51 -30 43 -104 30 -22 -9 -63 56 -27 -6 -24 22 -97 -14 -208 11 -88 -60 -28 58 -65 41 -120 25 -86 45 3 204 101 27 38 24 10 34 47 -21 69 11 17 -16 123 43 8 20 -38 33 70 81 -47 43 13 78 -40 122 55 73 75 32 32 92 -131 157 -133 53 -105 7 -91 -19 -97 -49 -44 -122 -271 27 -871 504 -257 169 -201 158 -126 138 -255 321 -140 227 -69 188 -22 162 39 246 39 46 73 16 161 -41 220 42 -19 53 -96 38 -114 7 -128 58 -50 57 -146 72 -56 75 -35 90 75 37 -6 47 -185 36 -88 -66 54 -53 -16 -57 -60 -47 -142 -56 -360 -71 -564 -18 -1316 8 -376 69 -362 117 -5 78 -236 123 -141 2 -114 90 -60 106 120 105 -25 77 -162 61 -124 85 -411 210 -77 150 -232 38 -145 51 -123 7 -136 -25 -133 -118 -879 20 -890 87 -418 110 -303 112 -31 123 -124 117 -69 37 -128 -34 -248 89 -203 145 -86 32 -112 78 -20 63 -49 27 -39 112 91 314 77 55 -6 49 -72 124 -23 5 -39 -82 -2 -46 -28 -31 -83 38 -72 8 -112 -71 -181 73 -84 64 -43 80 -85 11 -162 -9 -58 -27 -82 -42 -24 -83 -278 23 -309 52 -355 13 -1250 -320 -405 -74 -800 -90 -840 -39 -586 -8 -885 30 0 -25131 9352 0zM19165 3021l27 -86 25 -7 13 41 -36 40 0 49 -16 14 -13 -51zM18208 1157l40 -25 73 -101 97 -30 43 58 49 12 29 -14 2 67 45 63 99 93 93 42 137 11 94 -25 41 -32 -1 -81 36 -27 76 225 -122 123 -136 30 -102 -26 -241 76 -34 -36 -91 -15 -74 -76 32 -42 34 -105 -4 -75 -28 -69 -23 -14 -121 28 -43 -35zM18815 3449l-5 -109 75 18 13 44 -60 52 -23 -5zM8671 5130l120 -179 33 -144 172 -185 16 -78 96 -166 -69 -25 77 -51 131 -223 97 -61 46 -94 146 -78 -34 -79 64 -49 66 -11 126 74 77 -66 85 11 113 -102 176 -73 157 -244 156 -41 105 -68 229 2 84 -32 56 -52 262 -27 148 65 87 3 100 -29 20 -75 118 -78 16 -34 144 -18 94 -104 87 -15 47 -144 -6 -90 -52 -160 60 -68 233 48 158 0 334 73 333 176 217 200 167 84 206 271 127 115 12 42 138 131 222 63 141 -30 147 -93 122 -42 204 -23 239 65 155 113 72 -128 109 60 36 -12 52 20 -47 150 32 13 32 -45 112 -73 55 -6 34 -28 6 -28 -55 -224 31 -82 -2 -91 64 -136 1 -44 -16 -49 -159 -29 80 -490 154 34 89 114 78 6 104 -77 83 -125 1 -36 33 -54 55 -39 50 21 17 98 41 80 111 20 153 -40 88 -62 121 -169 17 -59 -55 -59 -10 -39 19 -54 107 -77 6 -82 45 -10 23 -33 48 4 102 -30 103 -90 86 145 -101 18 -43 43 -27 46 0 111 51 91 95 77 44 7 -14 94 14 40 62 60 107 12 64 -58 -4 -15 -48 -7 -28 -96 7 -36 84 -43 147 -120 19 -46 -54 -38 26 -99 125 -47 39 23 48 -29 45 13 15 59 42 18 62 -8 29 29 79 -11 332 46 131 70 38 57 -49 82 -17 67 65 183 42 20 25 99 -88 141 23 31 -3 34 -72 56 -32 70 -233 93 -28 72 -25 17 -167 36 -308 154 -359 230 -172 162 -79 116 -11 50 30 35 5 92 -54 59 -127 55 -55 65 -64 149 -66 21 -148 3 -69 44 38 335 47 54 18 475 62 39 32 88 128 65 -136 112 -15 150 39 160 98 120 5 56 -25 61 29 61 37 41 51 -27 125 79 261 94 80 -53 140 0 129 -98 33 -7 44 16 112 202 14 58 -93 20 -247 124 -75 59 -8 73 53 14 -85 211 -5 42 23 20 -157 297 -143 -8 -29 65 -20 -59 -133 -15 -89 -177 10 -23 141 -50 -16 -179 33 -22 11 -133 -79 -93 -176 -54 -47 16 -69 103 33 63 -4 44 65 99 -177 102 21 37 -18 28 -48 -2 -29 80 -160 80 11 87 -86 27 -273 142 -39 59 -54 -3 -19 -48 37 -95 26 -166 -36 -49 -175 -74 -193 -4 -58 -22 -23 -46 88 -18 68 -43 29 -40 -6 -65 -27 -93 -122 -245 -22 -152 -39 -59 -145 -125 -193 -84 -292 -35 -274 44 -100 35 -102 3 -143 59 -50 -44 -230 -76 -1 -39 -28 -34 -148 32 -144 -46 61 -195 -73 -56 -106 11 -114 57 -105 79 -47 60 -77 -2 -21 -52 -114 4 -434 238 -17 -45 -114 -13 -401 190 -155 114 -110 108 -75 145 -79 91 -76 51 -143 176 -282 439 -94 98 -114 62 -184 4 -272 -140 -177 -67 -166 -104 -129 -197 -156 -20 -40 -33 -8 -238 30 -23 -57 -208 -42 -64 -110 -76 -184 -78 -98 -80 -140 -58 -168 -157 -88 -50 -30 -31 -59 -159 -343 -293 -16 -181zM17935 5284l20 -69 24 -22 126 -18 42 -21 19 -34 66 2 37 29 15 55 31 27 -21 24 -19 128 81 69 -30 9 -25 39 -82 2 -60 -49 -93 -23 -89 -50 -31 -41 -11 -57zM18132 6000l25 -54 29 6 3 34 -24 24 -33 -10zM17564 732l13 -67 94 73 38 58 4 89 -33 24 -38 -31 -12 -97 -54 -23 -12 -26zM17553 4042l8 -41 51 -27 30 18 -2 31 -35 30 -35 17 -17 -28zM16862 12418l73 -79 0 -29 50 -29 34 8 17 -21 147 37 28 -8 34 21 -25 68 -56 30 -137 -21 -30 42 -36 6 -91 -9 -8 -16zM16967 7720l8 -62 110 26 26 57 88 54 28 75 -82 3 -64 24 -18 -51 -38 -26 -58 -100zM15126 26747l41 -54 134 -88 163 -62 97 17 24 34 -26 60 59 51 -168 76 -22 -19 -95 -15 -101 26 -106 -26zM15384 27000l-7 -57 64 -38 29 6 -13 31 60 39 -3 19 -130 0zM14906 12778l101 -27 63 -39 74 -1 -8 38 -116 54 -71 9 -43 -34zM14118 26612l49 -25 117 14 37 -36 148 -6 163 50 24 84 -129 67 -148 -27 -23 11 -149 -29 -65 -51 -24 -52zM13703 12726l27 -40 123 -17 56 -33 55 11 24 19 0 32 47 76 29 101 -6 38 -108 57 -44 -81 -73 -72 -20 -50 -86 -10 -24 -31zM10756 7854l15 -74 56 -83 81 0 66 61 124 54 66 66 51 24 185 -3 273 -62 72 11 84 -60 18 -50 -60 -69 16 -60 48 1 63 23 62 66 99 18 130 -43 72 68 92 177 65 33 133 -23 57 175 68 35 24 114 47 61 99 47 65 135 -20 60 -84 32 -31 72 -12 126 -31 27 -165 -35 -79 -122 15 -163 33 -46 39 10 43 -45 38 -9 4 -35 -42 -83 -85 -84 -73 -38 -122 -1 -63 6 -288 166 -45 3 -74 43 -20 84 -43 34 -42 78 -22 137 10 69 47 75 119 282 86 106 153 247 109 108 93 47 132 137 148 88 105 25 180 -42 153 13 101 -52 146 -121 122 55 77 69 56 20 180 -84 107 -3 100 74 -30 214 -93 22 -101 -49 -166 65 -58 -2 -47 -63 -59 -21 -436 156 -29 34 71 115 49 29 41 -28 73 -155 100 163 63 51 87 277 12 152 -67 236 -135 31 -246 -20 -126 -63 -80 -191 -57 -40 -71 31 -172 -51 -167 74 -93 -29 -135 -97 -278 -14 -57 -33 -39 -278 -89 -96 -71 -33 -161 -29 -28 -78 88 -70 -5 -156 -68 -336 -57 -124 19 -33 -141 -207 -27 -103 -76 -117 13 -63 -16 -55 -164 -183 25 -55 -3 -81 51 -54 28 -175 -6 -65 -27 -92 -71 -84 -104 -75 -37 27 -47 -20 -6 -131zM13855 13119l26 -82 39 -38 15 127 -21 72 -38 -28 -21 -51zM9624 6446l18 -24 48 23 17 35 -7 52 -76 -86zM9211 6513l100 -53 116 11 20 51 -18 109 -41 32 -107 2 -36 -50 -34 -102zM7530 26997l138 -52 5 -36 54 -23 21 13 -7 30 56 32 8 39 -275 -3z";
+/* ===== CONFIGURAÇÃO =====
+   ENDERECO: vazio de propósito. Se o repositório for público, qualquer pessoa lê o que estiver aqui.
+   Para mostrar o endereço no site, escreva a rua e o número entre as aspas.
+   CHAVE_MAPS: opcional. Chave gratuita da "Maps Embed API" do Google. Sem ela, o site usa o mapa embutido simples.
+   CREDITOS: autor das fotos que você colocar na pasta fotos. Exemplo: {cristo:"Maria Silva, CC BY 4.0"} */
+const ENDERECO="";
+const CHAVE_MAPS="";
+const CREDITOS={};
+/* Fotos: o site procura fotos/NOME.jpg; se não achar, usa a foto principal do artigo da Wikipédia; se falhar, mantém a ilustração. */
+const WIKI={capa:['Baía de Guanabara'],copacabana:['Praia de Copacabana','Copacabana'],leme:['Praia do Leme','Leme (bairro do Rio de Janeiro)'],'museu-do-amanha':['Museu do Amanhã'],ccbb:['Centro Cultural Banco do Brasil Rio de Janeiro','Centro Cultural Banco do Brasil'],'casa-franca-brasil':['Casa França-Brasil'],sapucai:['Sambódromo da Marquês de Sapucaí'],'jardim-botanico':['Jardim Botânico do Rio de Janeiro'],ipanema:['Praia de Ipanema','Ipanema'],leblon:['Praia do Leblon','Leblon'],arpoador:['Pedra do Arpoador','Arpoador'],'trem-corcovado':['Trem do Corcovado','Estrada de Ferro do Corcovado'],cristo:['Cristo Redentor'],lagoa:['Lagoa Rodrigo de Freitas'],'praia-vermelha':['Praia Vermelha (Rio de Janeiro)'],'pista-claudio-coutinho':['Pista Cláudio Coutinho'],bondinho:['Bondinho do Pão de Açúcar'],'pao-de-acucar':['Pão de Açúcar (Rio de Janeiro)','Morro do Pão de Açúcar'],'forte-de-copacabana':['Forte de Copacabana'],'mureta-da-urca':['Mureta da Urca','Urca']};
+const G=(q,lat,lng)=>({q,lat,lng});
+const L={
+apt:G(ENDERECO?ENDERECO+', Copacabana, Rio de Janeiro':'Posto 4, Avenida Atlântica, Copacabana, Rio de Janeiro',-22.9757,-43.1876),
+gig:G('Aeroporto Internacional do Galeão, Rio de Janeiro',-22.8145,-43.2465),
+mal:G('Avenida Nossa Senhora de Copacabana, 1133, Copacabana, Rio de Janeiro',-22.9800,-43.1912),
+leme:G('Praia do Leme, Rio de Janeiro',-22.9641,-43.1703),
+joal:G('Joaquina Bar e Restaurante, Avenida Atlântica, 974, Leme, Rio de Janeiro',-22.9646,-43.1735),
+amanha:G('Museu do Amanhã, Praça Mauá, 1, Rio de Janeiro',-22.8944,-43.1793),
+ccbb:G('Centro Cultural Banco do Brasil, Rua Primeiro de Março, 66, Rio de Janeiro',-22.9009,-43.1765),
+cfb:G('Casa França-Brasil, Rua Visconde de Itaboraí, 78, Rio de Janeiro',-22.9000,-43.1757),
+sap:G('Sambódromo da Marquês de Sapucaí, Rio de Janeiro',-22.9114,-43.1968),
+jb:G('Jardim Botânico do Rio de Janeiro, Rua Jardim Botânico, 1008',-22.9676,-43.2239),
+gav:G('Botânica Bistrô, Shopping da Gávea, Rua Marquês de São Vicente, 52, Rio de Janeiro',-22.9746,-43.2283),
+ipa:G('Praia de Ipanema, Posto 9, Rio de Janeiro',-22.9864,-43.2035),
+leb:G('Praia do Leblon, Rio de Janeiro',-22.9872,-43.2190),
+arp:G('Pedra do Arpoador, Rio de Janeiro',-22.9886,-43.1915),
+cv:G('Trem do Corcovado, Rua Cosme Velho, 513, Rio de Janeiro',-22.9412,-43.1983),
+cri:G('Cristo Redentor, Rio de Janeiro',-22.9519,-43.2105),
+jh:G('Joaquina, Cobal do Humaitá, Rua Voluntários da Pátria, 448, Rio de Janeiro',-22.9557,-43.1955),
+lag:G('Parque do Cantagalo, Lagoa Rodrigo de Freitas, Rio de Janeiro',-22.9752,-43.2010),
+tb:G('Restaurante Terra Brasilis, Praça General Tibúrcio, Urca, Rio de Janeiro',-22.9556,-43.1648),
+pista:G('Pista Cláudio Coutinho, Urca, Rio de Janeiro',-22.9553,-43.1640),
+bon:G('Bondinho Pão de Açúcar, Avenida Pasteur, 520, Rio de Janeiro',-22.9546,-43.1666),
+mur:G('Morro da Urca, Rio de Janeiro',-22.9515,-43.1650),
+pao:G('Pão de Açúcar, Rio de Janeiro',-22.9493,-43.1546),
+forte:G('Forte de Copacabana, Praça Coronel Eugênio Franco, 1, Rio de Janeiro',-22.9863,-43.1877),
+bar:G('Bar Urca, Rua Cândido Gaffrée, 205, Rio de Janeiro',-22.9430,-43.1600),
+val:G('Cais do Valongo, Avenida Barão de Tefé, Rio de Janeiro',-22.8972,-43.1874)};
+const V={
+geral:['1srwv7nxu0o','A história da cidade do Rio de Janeiro','Paulo Rezzutti, 33 min','Para ver antes de tudo'],
+real:['7LylVzWsSK4','A história por trás da família real','Eduardo Bueno, 8 min','Jardim Botânico e Casa França-Brasil'],
+abaixo:['WeAnt2dcgkM','O "Bota-Abaixo"','Paulo Rezzutti, 30 min','Centro do Rio'],
+valongo:['EAQranIgycA','Memórias do Cais do Valongo','28 min','Região do Museu do Amanhã'],
+ciata:['5yIe_0P4VAI','Tia Ciata: a matriarca do samba','TV Brasil, 26 min','Sapucaí'],
+jardim:['Wfp05eVZbo4','O Jardim Botânico do Rio','Paulo Rezzutti, 20 min','Jardim Botânico'],
+cristo:['US56GiQuQ0E','A história do Cristo e do Corcovado','Eduardo Bueno, 22 min','Trem do Corcovado e Cristo'],
+bondinho:['F8t6tmBfk_w','Bondinho: um século no céu do Rio','Folha de S.Paulo, 8 min','Pão de Açúcar'],
+forte:['sECldh7rv3g','Os 18 do Forte','TV Brasil, 25 min','Forte de Copacabana']};
+/* parada: h hora, t título, l lugar, p texto, m [modo, texto, origem], c cena, f foto, k [curto, mais, época, vídeo], g etiqueta */
+const D=[
+{id:'sex',s:'Sex',n:22,x:'sexta',t:'Chegada e Copacabana',r:'Pouso às 10h20, malas no maleiro, apartamento às 15h e fim de tarde na praia até o Leme.',
+pins:['apt','mal','leme','joal'],ord:['mal','apt','leme','joal'],nm:{mal:'Maleiro',leme:'Praia do Leme',joal:'Joaquina, no Leme'},obs:'A rota começa no maleiro. O aeroporto do Galeão fica ao norte, fora deste mapa.',
+P:[
+{h:'10h20',t:'Pouso no Galeão',l:'gig',c:'aviao',p:'O aeroporto fica na Ilha do Governador, na zona norte. Depois de pegar as malas, sigam para a área de embarque do Uber ou para o ponto de táxi. Recusem corrida oferecida por quem aborda no saguão.',
+k:['O aeroporto tem o nome de Tom Jobim, um dos autores de "Garota de Ipanema". O apelido Galeão é bem mais antigo: no século 17, um grande navio de guerra foi construído naquela ponta da ilha.','O navio se chamava Padre Eterno e foi um dos maiores do seu tempo. A ponta onde ele foi feito ficou conhecida como Ponta do Galeão, e o nome passou para o aeroporto.','e1565']},
+{h:'11h15',t:'Ida para Copacabana',l:'mal',p:'Vamos direto para o maleiro, porque o apartamento só libera a entrada às 15h.',m:['carro','Uber ou táxi, de 45 min a 1h15','gig']},
+{h:'12h30',t:'Deixar as malas e almoçar',l:'mal',p:'O maleiro é gratuito e fica no térreo, sala 112. Na sexta ele funciona das 10h às 19h. O almoço é em algum restaurante por perto.'},
+{h:'14h00',t:'Mercado ou primeira volta na orla',l:'mal',p:'Dá para comprar água, frutas e o café da manhã dos próximos dias.'},
+{h:'14h40',t:'Buscar as malas',l:'apt',p:'Do maleiro até o apartamento é perto.',m:['pe','10 min a pé, ou Uber por causa das malas','mal']},
+{h:'15h00',t:'Entrada no apartamento e descanso',l:'apt',c:'predio',p:(ENDERECO?ENDERECO+', Copacabana. ':'')+'Fica perto da praia, na altura do Posto 4.',
+k:['Vamos ficar em Copacabana, ao lado de Ipanema. O bairro vizinho foi aberto no fim do século 19 pelo Barão de Ipanema, que era dono de terras na região.','O título veio de um lugar chamado Ipanema, no interior de São Paulo, onde a família tinha negócios. Ele usou o mesmo nome no loteamento à beira-mar, a Vila Ipanema, que deu origem ao bairro que vamos conhecer no domingo.','e1822']},
+{h:'17h00',t:'Praia e calçadão até o Leme',l:'leme',c:'calcadao',f:'copacabana',f2:'leme',p:'Caminhada pela orla, com o mar à direita, do Posto 4 até o fim da praia, no Morro do Leme. São cerca de 2 km e meio, com quiosques no caminho para parar.',m:['pe','35 a 40 min a pé, sem parar','apt'],
+k:['O nome Copacabana veio da Bolívia. Comerciantes trouxeram para cá uma imagem de Nossa Senhora de Copacabana, santa venerada às margens do lago Titicaca, e a capela dela acabou dando nome à praia.','Até o fim do século 19, quase ninguém morava aqui. Os morros separavam a praia do resto da cidade. Em 1892 abriram o Túnel Velho, o bonde chegou e o bairro começou a crescer.</p><p>O desenho de ondas do calçadão foi copiado da Praça do Rossio, em Lisboa. Nos anos 1970, quando a praia foi alargada, o paisagista Roberto Burle Marx refez o calçadão e manteve as ondas.','e1889']},
+{h:'19h30',t:'Jantar no Joaquina',l:'joal',c:'mesa',p:'Restaurante de comida brasileira na Avenida Atlântica, 974, de frente para o mar.',m:['pe','5 min a pé. Na volta, uns 10 min de Uber até o apartamento','leme']}
+]},
+{id:'sab',s:'Sáb',n:23,x:'sábado',t:'Centro e samba',r:'Museu do Amanhã, almoço no CCBB, Casa França-Brasil e, à noite, ensaio na Sapucaí.',
+pins:['apt','amanha','ccbb','cfb','sap'],nm:{amanha:'Museu do Amanhã',ccbb:'CCBB e Lilia Bistrô',cfb:'Casa França-Brasil',sap:'Sapucaí (opcional)'},
+P:[
+{h:'9h15',t:'Saída para a Praça Mauá',l:'amanha',p:'O Centro fica a uns 10 km de Copacabana.',m:['carro','Uber, 30 a 45 min','apt']},
+{h:'10h00',t:'Museu do Amanhã',l:'amanha',c:'amanha',f:'museu-do-amanha',g:'Ingresso com hora marcada',p:'Museu de ciência com telas e salas interativas sobre o planeta e o futuro. A visita leva cerca de duas horas.',
+k:['O museu abriu em 2015, em cima de um píer, com projeto do arquiteto espanhol Santiago Calatrava. Ele marcou a reforma da zona do porto antes da Olimpíada de 2016.','Antes da obra, um viaduto chamado Perimetral passava por cima da praça e escondia a baía. Ele foi derrubado, e a beira da água virou um passeio para pedestres.</p><p>A poucos minutos dali fica o Cais do Valongo, onde desembarcaram centenas de milhares de africanos escravizados no começo do século 19. Foi o maior porto desse tipo nas Américas. O cais foi achado em escavações em 2011 e é Patrimônio Mundial desde 2017.','e1975','valongo']},
+{h:'12h00',t:'Fotos na área externa',l:'amanha',p:'A Praça Mauá e o píer têm vista para a baía e a Ponte Rio-Niterói. Se sobrar tempo, o Cais do Valongo está a uns 15 minutos a pé.'},
+{h:'12h45',t:'Almoço no Lilia Bistrô',l:'ccbb',c:'mesa3',p:'Fica dentro do CCBB, então depois do almoço já estamos no próximo passeio.',m:['pe','15 min a pé pela beira da baía, ou 5 a 10 min de Uber','amanha']},
+{h:'14h15',t:'Exposições do CCBB',l:'ccbb',c:'rotunda',f:'ccbb',p:'Centro cultural com exposições, museu e uma grande cúpula de vidro no saguão. A programação muda ao longo do ano.',
+k:['O prédio começou a ser construído em 1880 e foi inaugurado em 1906 para a Associação Comercial. Ali funcionava a bolsa de valores da época.','O pregão acontecia no saguão redondo, embaixo da cúpula. Nos anos 1920 o Banco do Brasil comprou o prédio e fez dele a sua sede, quando o Rio ainda era a capital do país. Com a mudança da capital para Brasília, em 1960, o banco foi junto. O centro cultural abriu em 1989.','e1889','abaixo']},
+{h:'15h30',t:'Casa França-Brasil',l:'cfb',c:'colunas',f:'casa-franca-brasil',p:'Prédio pequeno, com um salão central de colunas altas. A visita é rápida. Fecha às 17h.',m:['pe','2 min a pé, atrás do CCBB','ccbb'],
+k:['D. João VI encomendou o prédio em 1819 ao arquiteto francês Grandjean de Montigny. Era para os comerciantes fecharem negócios. É considerado o primeiro prédio neoclássico do Rio.','Grandjean veio com um grupo de artistas franceses chamado pelo governo para criar uma escola de artes no Brasil. O Rio era então a sede do reino português, e a corte queria uma cidade com cara de capital europeia.</p><p>Depois da Independência, em 1824, o prédio virou alfândega e ficou assim até 1944. Mais tarde foi tribunal e, por fim, centro cultural.','e1808','real']},
+{h:'16h30',t:'Volta e descanso',l:'apt',p:'Banho e lanche antes da noite.',m:['carro','Uber, 30 a 45 min','cfb']},
+{h:'19h15',t:'Saída para a Sapucaí',l:'sap',g:'Opcional',p:'Vamos decidir no dia, conforme o cansaço.',m:['carro','Uber, 30 a 40 min','apt']},
+{h:'20h00',t:'Ensaio técnico na Sapucaí',l:'sap',c:'sapucai',f:'sapucai',g:'Opcional',p:'Ensaio das escolas de samba para o desfile oficial. Nesta noite passam União de Maricá, Beija-Flor e Paraíso do Tuiuti. A entrada é gratuita, mas ainda falta confirmar se será preciso pegar ingresso pelo aplicativo Rio Carnaval.',
+k:['O samba carioca cresceu perto daqui, nas casas de famílias negras da região do porto e da antiga Praça Onze. A mais lembrada é a de Tia Ciata, baiana que recebia músicos em festas no quintal.','"Pelo Telefone", gravado em 1917, ficou conhecido como o primeiro samba de sucesso. A primeira escola de samba, a Deixa Falar, surgiu em 1928, no bairro do Estácio, vizinho da Sapucaí.</p><p>Durante décadas, as arquibancadas eram montadas e desmontadas todo ano. O Sambódromo, projeto de Oscar Niemeyer, ficou pronto em 1984 e deu um lugar fixo para o desfile.','e1975','ciata']},
+{h:'23h00',t:'Volta para o apartamento',l:'apt',p:'Peçam o carro ainda perto da saída, junto com o movimento.',m:['carro','Uber, 30 a 40 min','sap']}
+]},
+{id:'dom',s:'Dom',n:24,x:'domingo',t:'Jardim Botânico, Ipanema e Arpoador',r:'Manhã entre as palmeiras, tarde de praia e pôr do sol na Pedra do Arpoador.',
+pins:['apt','jb','gav','ipa','leb','arp'],nm:{jb:'Jardim Botânico',gav:'Botânica Bistrô',ipa:'Praia de Ipanema',leb:'Praia do Leblon',arp:'Pedra do Arpoador'},
+P:[
+{h:'8h00',t:'Saída para o Jardim Botânico',l:'jb',p:'Cedo o calor é menor e o jardim está mais vazio.',m:['carro','Uber, 20 a 30 min','apt']},
+{h:'8h30',t:'Jardim Botânico',l:'jb',c:'palmeiras',f:'jardim-botanico',g:'Precisa de ingresso',p:'Parque grande e com sombra: aleia das palmeiras, lago das vitórias-régias, orquidário e estufas. Levem repelente e água.',
+k:['D. João criou o jardim em 1808, poucos meses depois de chegar ao Rio fugindo de Napoleão. A ideia era adaptar ao Brasil plantas de valor, como as especiarias que Portugal comprava no Oriente.','No mesmo terreno funcionava uma fábrica de pólvora, também criada por ele. Restos dela podem ser vistos dentro do parque.</p><p>Conta a tradição que o próprio D. João plantou a primeira palmeira-imperial, em 1809, e que as outras descendem dela. Historiadores duvidam dessa parte. A palmeira existiu, passou dos 35 metros e foi destruída por um raio em 1972.','e1808','jardim']},
+{h:'12h00',t:'Almoço no Botânica Bistrô',l:'gav',c:'mesa2',p:'Fica no Shopping da Gávea, piso 1, loja 112. No domingo, a praça de alimentação só abre ao meio-dia. Saiam do jardim por volta das 11h30.',m:['carro','15 min a pé ou 5 a 10 min de Uber','jb']},
+{h:'13h30',t:'Praia de Ipanema',l:'ipa',c:'ipanema',f:'ipanema',p:'Dá para alugar cadeira e guarda-sol na areia. Combinem o preço antes. O Posto 9 é um bom ponto de encontro.',m:['carro','Uber, 10 a 20 min','gav'],
+k:['Foi neste bairro que Tom Jobim e Vinicius de Moraes viram passar a moça que inspirou "Garota de Ipanema", de 1962. O bar que eles frequentavam ainda existe e hoje tem o nome da música.','A bossa nova nasceu no fim dos anos 1950, em apartamentos da zona sul, misturando samba com um jeito mais baixo de cantar e tocar violão. O Rio vivia seus últimos anos como capital do país.</p><p>Os dois morros no fim da praia são os Dois Irmãos.','e1930']},
+{h:'16h00',t:'Caminhada até o Leblon',l:'leb',c:'leblon',f:'leblon',p:'Ipanema e Leblon são a mesma faixa de areia, separada por um canal, o Jardim de Alah. Aos domingos, a pista ao lado da praia costuma fechar para os carros e fica livre para pedestres.',m:['pe','25 min a pé pela orla','ipa'],
+k:['O nome vem de Charles Leblon, um francês que teve terras aqui no século 19. Naquele tempo a região era um areal longe da cidade.','No fim do século 19, uma chácara do Leblon abrigou um quilombo ligado ao movimento pelo fim da escravidão. As camélias plantadas ali viraram símbolo dos abolicionistas.','e1822']},
+{h:'17h30',t:'Pedra do Arpoador',l:'arp',c:'arpoador',f:'arpoador',p:'Fica na outra ponta de Ipanema. Cheguem com folga para achar lugar para sentar. O sol se põe às 18h42 e muita gente bate palma. A pedra é irregular, então vão de tênis ou chinelo firme.',m:['pe','40 a 45 min a pé, ou 10 min de Uber','leb'],
+k:['O nome vem do tempo em que se caçavam baleias nesta costa. A pedra servia para avistar e arpoar os animais que passavam perto.','A caça acabou e o nome ficou. A pedra divide Ipanema de Copacabana e olha para o oeste, com os Dois Irmãos na frente. No verão, o sol desce perto do mar, por isso o lugar enche nesta época.','e1565']},
+{h:'19h30',t:'Jantar em Ipanema ou Copacabana',l:'arp',p:'Ainda sem restaurante escolhido. As ruas de Ipanema perto do Arpoador têm muitas opções.',m:['pe','10 min a pé até os restaurantes. Depois, 10 min de Uber até o apartamento','arp']}
+]},
+{id:'seg',s:'Seg',n:25,x:'segunda',t:'Cristo Redentor e Lagoa',r:'Primeiro trem para o Cristo, almoço no Humaitá e fim de tarde na Lagoa.',
+pins:['apt','cv','cri','jh','lag'],nm:{cv:'Estação do trem',cri:'Cristo Redentor',jh:'Joaquina, no Humaitá',lag:'Lagoa'},
+P:[
+{h:'7h10',t:'Saída para o Cosme Velho',l:'cv',p:'Dia de acordar cedo. O primeiro trem costuma ser o mais vazio.',m:['carro','Uber, 20 a 30 min','apt']},
+{h:'8h00',t:'Trem do Corcovado',l:'cv',c:'trem',f:'trem-corcovado',g:'Ingresso com hora marcada',p:'O trem sobe pela mata da Floresta da Tijuca e leva uns 20 minutos. Estejam na estação com meia hora de folga.',
+k:['A ferrovia é mais velha que a estátua. Foi inaugurada em 1884 por D. Pedro II, para levar passageiros ao mirante no alto do morro.','No começo os trens eram a vapor. Em 1910 a linha passou a usar eletricidade, uma das primeiras do país. Nos anos 1920 e 1930, foi este trem que levou as peças e os materiais para montar o Cristo.','e1822','cristo']},
+{h:'8h30',t:'Cristo Redentor',l:'cri',c:'corcovado',f:'cristo',p:'O morro tem cerca de 700 metros. Lá de cima dá para achar quase todo o nosso roteiro: Lagoa, Ipanema, Copacabana, Pão de Açúcar e o Centro.',m:['trem','20 min de trem','cv'],
+k:['A estátua foi inaugurada em 12 de outubro de 1931. Tem 30 metros, mais 8 do pedestal, e foi paga em grande parte com doações dos católicos.','O projeto é do engenheiro Heitor da Silva Costa, com desenho do pintor Carlos Oswald. O escultor francês Paul Landowski fez a cabeça e as mãos. A primeira versão tinha uma cruz e um globo nas mãos; a ideia dos braços abertos veio depois.</p><p>Por fora, ela é coberta de pedacinhos triangulares de pedra-sabão, uma pedra comum em Minas Gerais que aguenta bem sol e chuva. Voluntárias ajudaram a colar as peças em tiras de tecido.','e1930','cristo']},
+{h:'10h30',t:'Descida de trem',l:'cv',p:'Pode ter fila para descer. Por isso o almoço está marcado com folga.',m:['trem','20 min de trem','cri']},
+{h:'12h00',t:'Almoço no Joaquina do Humaitá',l:'jh',c:'mesa',p:'É da mesma casa do jantar de sexta, mas em outro endereço: a Cobal do Humaitá, um mercado com feira e bares.',m:['carro','Uber, 10 a 20 min','cv']},
+{h:'13h30',t:'Descanso no apartamento',l:'apt',p:'Pausa nas horas mais quentes do dia.',m:['carro','Uber, 15 a 20 min','jh']},
+{h:'16h30',t:'Lagoa Rodrigo de Freitas',l:'lag',c:'lagoa',f:'lagoa',p:'Ciclovia de uns 7 km em volta da água, com quiosques, bicicletas para alugar e pedalinhos. Ficamos até o pôr do sol, às 18h42.',m:['carro','Uber, 10 min','apt'],
+k:['Rodrigo de Freitas era um jovem oficial português. Em 1702 ele se casou com Petronilha Fagundes, dona destas terras, e o nome dele ficou na lagoa.','Os indígenas chamavam o lugar de Sacopenapã. Os portugueses montaram aqui um engenho de açúcar ainda no século 16. As terras iam de Copacabana até a Gávea.</p><p>Em 1808, D. João tomou o engenho para fazer a fábrica de pólvora e o Jardim Botânico, que visitamos no domingo. No século 20, partes da lagoa foram aterradas para abrir ruas e prédios.','e1565']}
+]},
+{id:'ter',s:'Ter',n:26,x:'terça',t:'Urca e Pão de Açúcar',r:'Manhã livre, almoço na Praia Vermelha e pôr do sol no alto do Pão de Açúcar.',
+pins:['apt','tb','pista','bon','mur','pao'],nm:{tb:'Terra Brasilis',pista:'Praia Vermelha e pista',bon:'Estação do bondinho',mur:'Morro da Urca',pao:'Pão de Açúcar'},
+P:[
+{h:'9h00',t:'Praia ou manhã livre',l:'apt',p:'Copacabana está a dois minutos do apartamento.'},
+{h:'12h00',t:'Saída para a Urca',l:'tb',p:'A Urca é um bairro pequeno e tranquilo, entre o morro e a baía.',m:['carro','Uber, 15 a 25 min','apt']},
+{h:'12h30',t:'Almoço no Terra Brasilis',l:'tb',c:'mesa3',p:'Comida regional brasileira, com vista para a Praia Vermelha. A entrada é pelo Círculo Militar. Abre todos os dias ao meio-dia.'},
+{h:'14h00',t:'Praia Vermelha e Pista Cláudio Coutinho',l:'pista',c:'vermelha',f:'praia-vermelha',f2:'pista-claudio-coutinho',p:'A pista é um caminho plano de pouco mais de 1 km, entre a mata e o mar, na base dos morros. É comum ver micos. Não deem comida a eles.',m:['pe','2 min a pé','tb'],
+k:['O nome da praia vem da cor da areia, mais avermelhada que a das outras. A área é militar há muito tempo, e por isso ficou tão preservada.','Em novembro de 1935, soldados ligados ao Partido Comunista se rebelaram no quartel que existia aqui, contra o governo de Getúlio Vargas. Foram derrotados no mesmo dia. Vargas usou o episódio para aumentar a repressão e, em 1937, deu um golpe e virou ditador.','e1930']},
+{h:'15h30',t:'Bondinho até o Morro da Urca',l:'bon',c:'bondinho',f:'bondinho',g:'Ingresso com hora marcada',p:'É a primeira parte da subida, até 220 metros. Lá tem lanchonetes, mirantes e sombra.',m:['pe','5 min a pé','pista'],
+k:['O bondinho começou a funcionar em 1912. Foi o primeiro teleférico do Brasil e um dos primeiros do mundo.','A ideia foi do engenheiro Augusto Ferreira Ramos, em 1908, durante uma grande exposição na Praia Vermelha. Muita gente achou que era loucura. Trabalhadores escalaram a pedra levando material nas costas para montar os cabos.</p><p>O primeiro trecho abriu em outubro de 1912 e o segundo, até o Pão de Açúcar, em janeiro de 1913. Os carros eram de madeira.','e1889','bondinho']},
+{h:'17h00',t:'Bondinho até o Pão de Açúcar',l:'pao',c:'topo',f:'pao-de-acucar',p:'Segundo trecho, até 396 metros. O sol se põe às 18h41, com o Cristo no horizonte. Fiquem mais um pouco para ver a cidade acender.',m:['bondinho','3 min de bondinho','mur'],
+k:['A cidade começou aqui embaixo. Em 1º de março de 1565, Estácio de Sá fundou o Rio entre o Pão de Açúcar e o morro ao lado, para expulsar os franceses que ocupavam a baía.','Os franceses estavam instalados desde 1555 e eram aliados dos tupinambás. Os portugueses tinham apoio dos temiminós, de Arariboia, que depois fundou Niterói. A guerra terminou em 1567. Estácio de Sá morreu de uma flechada, e a cidade foi levada para um morro no Centro.</p><p>Sobre o nome, a explicação mais comum é que a pedra lembra os cones em que se guardava o açúcar. Outra versão diz que vem de uma expressão tupi.','e1565','geral']},
+{h:'19h15',t:'Descida e volta',l:'apt',p:'A descida também é em dois trechos. Pode ter fila depois do pôr do sol.',m:['carro','Uber, 15 a 25 min','bon']}
+]},
+{id:'qua',s:'Qua',n:27,x:'quarta',t:'Forte de Copacabana e Mureta da Urca',r:'Café com vista no Forte, tarde livre e petiscos olhando a baía.',
+pins:['apt','forte','bar'],nm:{forte:'Forte de Copacabana',bar:'Mureta e Bar Urca'},
+P:[
+{h:'9h45',t:'Chegada ao Forte',l:'forte',p:'O Forte abre às 10h. Chegando antes, pegamos mesa boa no café.',m:['pe','20 min a pé pela orla, ou 5 a 10 min de Uber','apt']},
+{h:'10h00',t:'Café na Confeitaria Colombo',l:'forte',c:'cafe',f:'confeitaria-colombo-forte',g:'Precisa de ingresso do Forte',p:'As mesas ficam do lado de fora, com a praia de Copacabana inteira na frente.',
+k:['A Colombo foi aberta em 1894, no Centro, por imigrantes portugueses. Era ponto de encontro de políticos e escritores. A casa do Forte é uma filial.','A loja original ainda funciona na Rua Gonçalves Dias, com espelhos enormes trazidos da Bélgica. Ela é da época em que o Rio, já capital da República, queria se parecer com Paris.','e1889']},
+{h:'11h15',t:'Museu, canhões e vista',l:'forte',c:'forte',f:'forte-de-copacabana',p:'Dá para entrar na fortaleza, ver os alojamentos e subir até as cúpulas dos canhões, na ponta da pedra.',
+k:['O Forte ficou pronto em 1914 para proteger a entrada da baía. Mas ficou famoso por uma revolta contra o próprio governo, em julho de 1922.','Jovens oficiais não aceitavam a eleição de Artur Bernardes nem o domínio das elites de São Paulo e Minas. O levante fracassou, e a maior parte dos soldados desistiu. Um pequeno grupo saiu a pé pela Avenida Atlântica para enfrentar a tropa. Ficou conhecido como os 18 do Forte, e só dois sobreviveram: Siqueira Campos e Eduardo Gomes.</p><p>A revolta abriu o movimento tenentista. Oito anos depois, em 1930, muitos desses militares ajudaram Getúlio Vargas a tomar o poder.</p><p>Antes do Forte, nesta pedra ficava a capela de Nossa Senhora de Copacabana, a que deu nome ao bairro.','e1889','forte']},
+{h:'13h00',t:'Almoço em Copacabana',l:'apt',p:'Restaurante a escolher, no caminho de volta.',m:['pe','10 a 20 min a pé','forte']},
+{h:'14h30',t:'Praia ou compras',l:'apt',p:'Última tarde na praia. É uma boa hora para as lembranças.'},
+{h:'16h45',t:'Saída para a Urca',l:'bar',p:'No fim da tarde o trânsito é mais pesado.',m:['carro','Uber, 20 a 35 min','apt']},
+{h:'17h15',t:'Mureta da Urca',l:'bar',c:'mureta',f:'mureta-da-urca',p:'É só um muro baixo na beira da baía, onde as pessoas sentam para comer e conversar. Os petiscos e bebidas vêm do Bar Urca, do outro lado da rua. Peçam pastel e bolinho de bacalhau.',
+k:['Boa parte da Urca foi construída sobre aterro, nos anos 1920. Antes disso, a água batia direto na pedra dos morros.','O bairro ficou famoso pelo Cassino da Urca, que funcionou de 1933 a 1946. Carmen Miranda cantava ali quando foi convidada para trabalhar nos Estados Unidos. Em 1946, o presidente Dutra proibiu o jogo no país e o cassino fechou. O prédio depois foi sede da TV Tupi e continua de pé, na beira da praia da Urca.','e1930']},
+{h:'20h30',t:'Volta e malas',l:'apt',p:'Deixem quase tudo pronto, porque na quinta saímos cedo.',m:['carro','Uber, 20 a 25 min','bar']}
+]},
+{id:'qui',s:'Qui',n:28,x:'quinta',t:'Volta para casa',r:'Café cedo, saída às 7h30 e voo às 11h.',
+pins:['apt','gig'],nm:{gig:'Aeroporto do Galeão'},
+P:[
+{h:'6h30',t:'Café da manhã',l:'apt',p:'No apartamento, com o que sobrou do mercado.'},
+{h:'7h15',t:'Saída do apartamento',l:'apt',p:'Confiram tomadas, geladeira, banheiro e documentos antes de fechar a porta. As malas vão conosco, porque o maleiro só abre às 10h.'},
+{h:'7h30',t:'Ida para o aeroporto',l:'gig',c:'volta',p:'Saímos cedo porque é dia de semana e o trânsito da manhã é pesado.',m:['carro','Uber ou táxi, de 45 min a 1h15','apt']},
+{h:'9h00',t:'Chegada ao Galeão',l:'gig',p:'Duas horas antes do voo, com tempo para despachar as malas.'},
+{h:'11h00',t:'Voo de volta',l:'gig',p:'Fim da viagem.'}
+]}];
+const E=[
+['e1502','Antes de 1565','Tupinambás, portugueses e franceses','A Baía de Guanabara era terra tupinambá. Os portugueses chegaram em 1º de janeiro de 1502, e daí veio o nome Rio de Janeiro. Em 1555, foram os franceses que se instalaram primeiro, em uma ilha da baía.',[['ter',5,'A baía vista do Pão de Açúcar']]],
+['e1565','1565 a 1763','A fundação e o açúcar','Estácio de Sá fundou a cidade em 1565, ao pé do Pão de Açúcar, e os franceses foram expulsos dois anos depois. A economia girava em torno dos engenhos de açúcar e, mais tarde, do ouro que descia de Minas para o porto. Tudo isso dependia do trabalho de pessoas escravizadas.',[['ter',5,'Pão de Açúcar, onde a cidade começou'],['seg',6,'Lagoa, antigo engenho de açúcar'],['dom',5,'Arpoador, do tempo das baleias']]],
+['e1763','1763 a 1808','Capital da colônia','A capital do Brasil saiu de Salvador e veio para o Rio. O governo queria ficar mais perto do ouro de Minas e das disputas com os espanhóis no sul.',[]],
+['e1808','1808 a 1821','A corte portuguesa no Rio','Napoleão invadiu Portugal e a família real fugiu para cá com milhares de pessoas. Por treze anos, o Rio foi a sede de um império europeu. D. João abriu os portos e criou o Jardim Botânico, a Biblioteca Real e o Banco do Brasil.',[['dom',1,'Jardim Botânico'],['sab',5,'Casa França-Brasil'],['sab',4,'CCBB, antiga sede do Banco do Brasil']]],
+['e1822','1822 a 1889','Capital do Império','O Rio foi a capital de D. Pedro I e D. Pedro II. O café enriqueceu a região, também com trabalho escravizado. No Cais do Valongo desembarcaram centenas de milhares de africanos. A Lei Áurea foi assinada no Paço, no Centro, em 1888. No ano seguinte veio a República.',[['sab',1,'Cais do Valongo, perto do Museu do Amanhã'],['seg',1,'Trem do Corcovado, de 1884'],['sex',5,'Copacabana e o Barão de Ipanema']]],
+['e1889','1889 a 1930','A República e a cidade nova','O prefeito Pereira Passos derrubou cortiços e abriu avenidas largas no Centro, entre 1902 e 1906. A obra ficou conhecida como bota-abaixo. Muita gente pobre perdeu a casa e subiu os morros. Na mesma época, túneis e bondes levaram a cidade para a praia.',[['sex',6,'Copacabana, que cresceu depois do túnel'],['ter',4,'O bondinho, de 1912'],['qua',2,'Forte de Copacabana e a revolta de 1922']]],
+['e1930','1930 a 1960','Vargas, rádio e bossa nova','Getúlio Vargas chegou ao poder em 1930 e governou por quase vinte anos, em dois períodos. O Cristo foi inaugurado em 1931 e o Maracanã, em 1950. Vargas se matou no Palácio do Catete em 1954. No fim da década, a bossa nova surgiu na zona sul.',[['seg',2,'Cristo Redentor'],['qua',6,'Urca, do cassino e de Carmen Miranda'],['dom',3,'Ipanema, da bossa nova']]],
+['e1960','1960 a 1975','O Rio deixa de ser capital','Brasília virou a capital em 1960, e o governo foi embora aos poucos. O Rio passou a ser um estado separado, a Guanabara, até ser unido ao Estado do Rio em 1975. Em 1968, a Passeata dos Cem Mil ocupou o Centro contra a ditadura militar.',[['sab',4,'CCBB, sede do banco até a mudança']]],
+['e1975','1975 até hoje','Sambódromo, porto e Olimpíada','O Sambódromo é de 1984. A Copa de 2014 e a Olimpíada de 2016 trouxeram obras, como a reforma do porto. A cidade também convive com a crise nas contas do estado, o tráfico armado e as milícias.</p><p>Durante a nossa viagem, o prefeito será Eduardo Cavaliere e o governador, Douglas Ruas, eleito em 2026. A prefeitura cuida das ruas, dos ônibus, do VLT e da orla. O estado cuida das polícias e do metrô.',[['sab',8,'Sapucaí'],['sab',1,'Museu do Amanhã']]]];
+const DIC=[
+['Segurança',['Celular guardado na rua e na orla. Se precisar usar, entrem em uma loja ou em um quiosque.','À noite, prefiram Uber a caminhar por ruas vazias.','Aos sábados o Centro tem pouco movimento. Entre lugares distantes, melhor ir de carro.','Antes de entrar no Uber, confiram a placa e o nome do motorista.','No aeroporto, recusem corrida oferecida no saguão.']],
+['Praia e calor',['Levem só o essencial para a areia: canga, água, protetor e pouco dinheiro.','Bandeira vermelha quer dizer mar perigoso. Nesse caso, não entrem.','Os postos de salva-vidas servem de endereço. O nosso é o Posto 4.','Repassem o protetor a cada duas horas e depois do mar.','Janeiro é muito quente, e pode cair temporal no fim da tarde. Tenham uma capa leve na mochila.']],
+['Documentos',['Todos precisam de documento com foto, no voo e nos passeios.','Quem paga meia-entrada deve levar a carteirinha de estudante.','Para a menor de idade, levem também um documento que comprove o parentesco com o responsável.','Guardem uma foto dos documentos e dos ingressos no celular.']],
+['O que comer',['Mate com limão e biscoito Globo: o lanche clássico da areia, vendido por ambulantes.','Feijoada: feijão-preto com carnes, arroz, couve, farofa e laranja. Muitos restaurantes servem aos sábados.','Filé à Oswaldo Aranha: bife alto coberto com alho frito. Tem o nome de um político gaúcho que pedia o prato assim em um restaurante do Rio.','Bolinho de bacalhau e pastel: pedidos certos em botequim, inclusive no Bar Urca.']]];
 
-  <body>
-    <header>
-      <div>
-        <div class="logo">Pedro Muller Legnaghi</div>
-        <div class="title">Programador Web Full Stack</div>
-      </div>
-      <nav>
-        <a href="/index.html" class="nav-link">Início</a>
-        <a href="/sobre.html" class="nav-link">Sobre Mim</a>
-        <a href="/contato.html" class="nav-link">Contato</a>
-      </nav>
-      <div></div>
-    </header>
-    <div class="container">
-      <section>
-        <h1>Pedro Muller Legnaghi, Programador</h1>
-        <p>
-          Sou um programador web full stack apaixonado por desenvolvimento de
-          software e tecnologia. Tenho experiência com várias tecnologias web
-          modernas, incluindo HTML, CSS, JavaScript, Ruby on Rails e PostgreSQL.
-        </p>
-      </section>
+/* cenas */
+const g=(id,a,b)=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+let gi=0;
+const R=(x,y,w,h,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`,C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,Pp=(d,f,e='')=>`<path d="${d}" fill="${f}" ${e}/>`,T=(x,y,s,b)=>`<g transform="translate(${x} ${y}) scale(${s})">${b}</g>`;
+const ceu=(a,b)=>{const i='g'+(++gi);return `<defs>${g(i,a,b)}</defs>`+R(0,0,400,225,`url(#${i})`)};
+const DIA=['#58b7e0','#d9f1f6'],TAR=['#f0643c','#ffd38a'],NOI=['#14233f','#3a3f70'];
+const pao=(f1='#3f6b57',f2='#58806a')=>Pp('M-110 100C-92 62-70 48-42 50C-14 52 0 74 14 100z',f2)+Pp('M0 100C10 62 16 10 46 4C74 0 86 44 96 100z',f1);
+const irm=(f='#4a6d6a')=>Pp('M0 100C18 66 30 12 50 8C64 8 68 42 80 54C90 40 100 38 108 42C124 52 136 80 156 100z',f);
+const corc=(f='#3d6b52')=>Pp('M-150 100C-110 70-70 52-44 30C-30 14-18 2 0 0C12 4 22 40 46 56C80 74 120 84 160 100z',f)+Pp('M-1.6 0V-13H-9V-15.4H-1.6C-2.4-19 2.4-19 1.6-15.4H9V-13H1.6V0z','#fff');
+const palm=(x,y,h,s=1)=>R(x-2.2*s,y-h,4.4*s,h,'#b79c74')+[-70,-35,0,35,70,180].map(a=>`<path transform="translate(${x} ${y-h}) rotate(${a}) scale(${s})" d="M0 0C4-10 6-24 0-36C-7-24-4-10 0 0z" fill="#2f7d4f"/>`).join('');
+const gs=(x,y,c)=>R(x-1,y-26,2,28,'#7a5a3a')+Pp(`M${x-22} ${y-20}C${x-16} ${y-40} ${x+16} ${y-40} ${x+22} ${y-20}z`,c)+Pp(`M${x-7} ${y-20}C${x-6} ${y-34} ${x+6} ${y-34} ${x+7} ${y-20}z`,'#fff');
+const pes=(x,y,c='#1d2b38',s=1)=>T(x,y,s,C(0,-17,3.6,c)+Pp('M-4.5 0V-9C-4.5-14 4.5-14 4.5-9V0z',c));
+const mar=(y,c='#1c86ad')=>R(0,y,400,225-y,c)+[0,1,2,3].map(i=>`<path d="M${30+i*95} ${y+14+i%2*12}h36" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>`).join('');
+const nuv=(x,y)=>Pp(`M${x} ${y}h54a10 10 0 0 0-10-14a16 16 0 0 0-30-3a10 10 0 0 0-14 17z`,'#fff','opacity=".85"');
+const jato=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})">`+Pp('M-70 0C-66-9 40-12 62-3C70 1 66 7 54 8H-54C-64 8-70 6-70 0z','#fff')+Pp('M-70 0L-84-26H-70L-48-4z','#ff7a2f')+Pp('M-10 4L-44 34H-28L22 4z','#c9d8df')+[0,1,2,3,4,5].map(i=>C(-34+i*13,-2,2.2,'#075b85')).join('')+'</g>';
+const S={
+capa:()=>ceu('#2f9fd2','#ffe3b0')+C(70,82,24,'#ffd257')+nuv(120,48)+nuv(300,34)+T(150,56,.9,corc('#7ba596'))+T(268,38,1.12,pao())+mar(149)+Pp('M0 225V190C90 150 190 176 270 200C320 214 360 218 400 216V225z','#f3dca6')+Pp('M0 225V206C90 172 180 196 260 215L280 225z','#fff')+Pp('M0 219C20 209 30 209 45 212S75 204 95 203S130 206 150 206S185 212 205 212L200 219C180 220 160 212 145 214S110 210 90 212S50 220 0 224z','#1b1f22')+palm(36,200,78,1.25)+palm(76,192,56,1),
+aviao:()=>ceu(...DIA)+nuv(40,60)+nuv(290,150)+T(60,128,.6,corc('#8db7ab'))+T(270,124,.7,pao('#6f9a8b','#86ac9c'))+mar(188)+jato(205,82,8),
+volta:()=>ceu('#5c8fd0','#ffd9a0')+nuv(250,60)+C(330,150,26,'#ffcf5c')+T(120,122,.75,pao('#5b7a80','#74929a'))+mar(196)+jato(190,80,-12),
+predio:()=>ceu(...DIA)+nuv(300,50)+[[20,70,86,'#f2b98a'],[116,40,96,'#fff'],[222,58,80,'#9fd0d3'],[312,84,88,'#f6d98d']].map(([x,y,w,c])=>R(x,y,w,155,c)+Array.from({length:12},(_,i)=>R(x+10+i%3*(w-20)/3,y+14+(i/3|0)*26,(w-20)/3-8,14,'#2b5a73')).join('')).join('')+R(0,195,400,30,'#c9b48a')+palm(214,210,70)+palm(108,212,58,.9),
+calcadao:()=>ceu(...DIA)+T(290,48,.85,pao('#4f7d69','#6b947f'))+R(0,132,400,30,'#1c86ad')+R(0,156,400,18,'#f3dca6')+R(0,172,400,53,'#fff')+[0,1,2].map(j=>`<path d="M-20 ${184+j*17}q25-15 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#1b1f22" stroke-width="8"/>`).join('')+gs(70,164,'#ff7a2f')+gs(130,166,'#d8335b')+palm(350,176,80,1.1)+pes(215,178)+pes(232,178,'#a33'),
+prato:(bg,m,f)=>ceu(bg,bg)+Pp('M0 160H400V225H0z',m)+`<ellipse cx="200" cy="140" rx="112" ry="62" fill="#fff"/><ellipse cx="200" cy="138" rx="84" ry="45" fill="#eef3f4"/>`+f+R(66,84,6,112,'#cfdbe0')+R(328,84,6,112,'#cfdbe0')+Pp('M60 60h18v26a9 9 0 0 1-18 0z','#cfdbe0')+Pp('M322 100C318 60 340 56 340 100z','#cfdbe0'),
+mesa:()=>S.prato('#0b6a96','#e9c98f',Pp('M140 138C140 108 196 106 196 138C196 162 140 164 140 138z','#3a2320')+Pp('M196 128C206 102 262 108 258 136C254 156 202 156 196 128z','#fdf6e3')+Pp('M176 160C190 144 240 146 246 160C234 176 190 178 176 160z','#3f8f4f')+C(250,150,11,'#ffa52e')),
+mesa2:()=>S.prato('#d9573a','#f6e2b8',[[160,130,'#4f9f55'],[196,120,'#7dbb5a'],[232,132,'#3f8f4f'],[180,152,'#7dbb5a'],[216,154,'#4f9f55']].map(([x,y,c])=>C(x,y,22,c)).join('')+[[172,138],[206,130],[236,146],[196,160]].map(([x,y])=>C(x,y,8,'#e5402f')).join('')+[[188,142],[222,142],[158,122]].map(([x,y])=>C(x,y,5,'#fff3c4')).join('')),
+mesa3:()=>S.prato('#2c7a63','#e2bd85',Pp('M128 124H272C272 176 244 184 200 184S128 176 128 124z','#5b3524')+`<ellipse cx="200" cy="124" rx="72" ry="21" fill="#5b3524"/><ellipse cx="200" cy="124" rx="62" ry="15" fill="#f0932f"/>`+Pp('M166 122C178 112 204 112 214 122C204 132 178 132 166 122zM214 122l12-8v16z','#fff')+C(236,126,5,'#d9342b')+C(154,126,5,'#4f9f55')+C(188,133,4,'#4f9f55')),
+amanha:()=>ceu(...DIA)+nuv(50,52)+R(0,158,400,67,'#1c86ad')+R(30,152,340,12,'#d7dde0')+Pp('M44 150L120 108H330L384 92L342 150z','#fff')+Array.from({length:11},(_,i)=>Pp(`M${126+i*19} 108l-14-26 26 26z`,'#e3ebee')+R(110+i*20,122,11,18,'#4e7f95')).join('')+[90,150,210,270].map(x=>`<path d="M${x} 184h34" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>`).join('')+pes(70,152)+pes(84,152,'#a33'),
+rotunda:()=>R(0,0,400,225,'#f2dfbd')+Pp('M90 120C90 20 310 20 310 120z','#8ecae0')+[0,1,2,3,4,5,6].map(i=>`<path d="M200 44L${98+i*34} 120" stroke="#f7efe0" stroke-width="4"/>`).join('')+R(70,116,260,14,'#fff')+[84,132,180,228,276].map(x=>R(x,130,26,72,'#fff')+R(x-4,198,34,8,'#d9c49c')).join('')+R(0,205,400,20,'#8b5e3c')+pes(170,214)+pes(218,214,'#a33')+pes(232,214,'#075b85',.8),
+colunas:()=>ceu(...DIA)+R(60,96,280,104,'#f7d27c')+Pp('M46 98L200 44L354 98z','#fff')+Pp('M96 90L200 56L304 90z','#f7d27c')+R(46,96,308,10,'#fff')+[78,122,166,216,260,304].map(x=>R(x,106,16,92,'#fff')).join('')+Pp('M184 200V142a16 16 0 0 1 32 0V200z','#3c6b4e')+R(0,198,400,27,'#cbb690')+pes(130,212)+pes(146,212,'#a33'),
+sapucai:()=>ceu(...NOI)+[60,150,250,340].map(x=>Pp(`M${x} 20L${x-46} 225H${x+46}z`,'#ffe9a8','opacity=".16"')).join('')+Pp('M0 100L120 150V200H0z','#53618f')+Pp('M400 100L280 150V200H400z','#53618f')+Array.from({length:44},(_,i)=>C(i%2?6+i*2.4:394-i*2.4,128+(i*17%58)+i*.3,2.8,['#ff7a2f','#ffd257','#fff','#e84a7a'][i%4])).join('')+R(0,196,400,29,'#c9cfe0')+`<path d="M150 196C150 90 194 90 200 150C206 90 250 90 250 196" fill="none" stroke="#fff" stroke-width="9"/>`+[110,140,170,200,230,260,290].map((x,i)=>pes(x,214,['#ff7a2f','#ffd257','#e84a7a'][i%3],1.15)+C(x,190,5,['#ffd257','#e84a7a','#fff'][i%3])).join(''),
+palmeiras:()=>ceu(...DIA)+Pp('M0 225V120C60 96 140 104 200 128C260 104 340 96 400 120V225z','#4f9a63')+Pp('M186 128H214L330 225H70z','#efd9a6')+[[170,140,64,.55],[230,140,64,.55],[142,164,100,.85],[258,164,100,.85],[92,204,158,1.35],[308,204,158,1.35]].map(a=>palm(...a)).join('')+pes(196,168)+pes(208,168,'#a33'),
+ipanema:()=>ceu(...DIA)+nuv(60,46)+C(330,40,16,'#ffd257')+T(210,34,1.05,irm())+mar(136)+Pp('M0 225V180C120 166 260 190 400 172V225z','#f3dca6')+gs(60,206,'#ff7a2f')+gs(130,202,'#0a7fa8')+gs(210,212,'#e0a100')+gs(300,206,'#d8335b')+pes(165,210)+pes(345,208,'#a33'),
+leblon:()=>ceu('#7cc4e4','#ffe7bd')+T(120,8,1.4,irm('#41685d'))+mar(146,'#2791b4')+Pp('M0 225V196C140 176 270 206 400 186V225z','#f3dca6')+palm(40,206,90,1.2)+palm(84,204,64,.95)+gs(230,214,'#0a7fa8')+pes(290,212)+pes(304,212,'#a33'),
+arpoador:()=>ceu(...TAR)+C(150,112,24,'#fff0b5')+T(60,50,.9,irm('#8d4a4f'))+R(0,140,400,85,'#c2563f')+R(128,144,44,3,'#ffe6a5')+R(120,156,60,3,'#ffe6a5','opacity=".7"')+R(134,168,34,3,'#ffe6a5','opacity=".5"')+Pp('M190 225C214 176 262 158 320 154C360 152 384 158 400 164V225z','#3b2430')+[262,282,300,316,336,356,376].map((x,i)=>pes(x,164-i%3*3+(x<270?6:0),'#1b0f17')).join(''),
+trem:()=>ceu(...DIA)+T(260,30,1.05,corc('#4b8561'))+Pp('M0 225V170C130 150 270 130 400 96V225z','#2f6b48')+Pp('M0 214L400 128V138L0 224z','#7a5a3a')+`<g transform="translate(150 146) rotate(-12)">`+R(-90,-10,84,42,'#d42f2f','rx="6"')+R(0,-10,84,42,'#d42f2f','rx="6"')+[-82,-62,-42,-24,8,28,48,66].map(x=>R(x,-3,14,15,'#fff')).join('')+R(-90,18,174,5,'#ffd257')+'</g>',
+corcovado:()=>ceu('#3f9fd0','#ffe9c4')+nuv(40,60)+nuv(300,96)+T(200,62,1.7,corc())+Pp('M0 225V190C120 170 280 176 400 196V225z','#234e3a'),
+lagoa:()=>ceu('#f08a4b','#ffe0a6')+T(130,40,1,corc('#4f6f63'))+R(0,136,400,89,'#3a8ea6')+C(330,92,16,'#fff0b5')+R(300,150,60,3,'#ffe6a5')+[[110,186],[230,200]].map(([x,y])=>Pp(`M${x-34} ${y}C${x-30} ${y+18} ${x+30} ${y+18} ${x+36} ${y-8}L${x+14} ${y-4}z`,'#fff')+`<path d="M${x-26} ${y+2}C${x-44} ${y-30} ${x-20} ${y-42} ${x-14} ${y-30}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`+pes(x+4,y,'#075b85')).join('')+palm(384,215,96,1.2),
+vermelha:()=>ceu(...DIA)+T(180,24,1.35,pao())+mar(158)+Pp('M0 225V176C100 170 200 200 280 225z','#dba277')+Pp('M280 158C330 150 370 160 400 150V190C360 180 320 176 280 170z','#2f6b48')+gs(70,204,'#ff7a2f')+pes(120,206)+pes(134,206,'#a33'),
+bondinho:()=>ceu(...DIA)+nuv(30,150)+T(270,70,1.45,pao())+mar(206)+`<path d="M0 34L330 82" stroke="#263842" stroke-width="2.5"/><path d="M0 44L330 88" stroke="#263842" stroke-width="1.5"/>`+R(128,54,3,24,'#263842')+R(82,76,96,46,'#ffd257','rx="16"')+R(92,84,76,20,'#2b5a73','rx="6"')+[104,120,138,154].map(x=>C(x,96,4.5,'#f5d5b8')).join(''),
+topo:()=>ceu(...TAR)+C(96,96,20,'#fff0b5')+T(130,64,.8,corc('#8d4a4f'))+R(0,142,400,83,'#b9573f')+Pp('M0 150C70 140 120 158 200 146C190 170 90 170 0 178z','#5c3340')+Array.from({length:22},(_,i)=>C(8+i*8.4,154+i*7%14,1.5,'#ffe9a8')).join('')+Pp('M210 225C240 190 300 178 400 176V225z','#3b2430')+R(262,162,138,3,'#ffe0a6')+[270,300,330,360,390].map(x=>R(x,162,2.5,20,'#ffe0a6')).join('')+pes(290,184,'#1b0f17',1.2)+pes(312,183,'#1b0f17',1.2)+pes(346,182,'#1b0f17',1.1),
+cafe:()=>ceu(...DIA)+T(300,60,.6,pao('#6f9a8b','#86ac9c'))+R(0,120,400,34,'#1c86ad')+Pp('M0 154C120 138 260 140 400 128V170H0z','#f3dca6')+R(0,164,400,61,'#fff')+`<ellipse cx="190" cy="196" rx="70" ry="13" fill="#d7e3e7"/>`+Pp('M146 146h84c0 38-14 48-42 48s-42-10-42-48z','#075b85')+`<path d="M230 154c26-4 26 26-6 26" fill="none" stroke="#075b85" stroke-width="7"/><path d="M172 136c-8-12 8-16 0-28M200 136c-8-12 8-16 0-28" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>`+Pp('M288 196C288 172 344 172 344 196z','#d99642')+gs(60,176,'#ff7a2f'),
+forte:()=>ceu(...DIA)+nuv(280,50)+mar(140)+Pp('M0 225V152C80 140 220 146 300 172C340 186 360 206 368 225z','#b9b2a3')+Pp('M70 158C70 118 170 118 170 158z','#6d7a74')+R(150,132,96,7,'#4b5752')+R(150,143,96,7,'#4b5752')+Pp('M196 176C196 150 262 150 262 176z','#6d7a74')+R(250,160,60,5,'#4b5752')+R(30,96,3,60,'#fff')+Pp('M33 96h34v20H33z','#2f8f4f')+Pp('M36 106L50 98L64 106L50 114z','#ffd257')+pes(118,204)+pes(134,204,'#a33'),
+mureta:()=>ceu(...TAR)+C(300,100,20,'#fff0b5')+T(110,68,.7,corc('#8d4a4f'))+R(0,138,400,87,'#b9573f')+[[70,160],[190,152],[330,168]].map(([x,y])=>Pp(`M${x-20} ${y}h40l-7 10h-26z`,'#fff')+Pp(`M${x} ${y-3}v-28l16 28z`,'#fff')).join('')+R(0,194,400,31,'#e6d6bd')+R(0,190,400,7,'#fff')+[96,120,206,228,296].map((x,i)=>pes(x,191,i%2?'#7b1f33':'#1b0f17',1.3)).join('')+R(158,176,9,15,'#ffd257')+R(172,176,9,15,'#ffd257')};
+const cena=(k,cls='')=>`<svg class="cena ${cls}" viewBox="0 0 400 225" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${S[k]()}</svg>`;
+const onda=`<svg class="calc" aria-hidden="true"><defs><pattern id="cw" width="56" height="26" patternUnits="userSpaceOnUse"><path d="M0 8q14-11 28 0q14 11 28 0v10q-14 11-28 0q-14-11-28 0z" fill="#14181a"/></pattern></defs><rect width="100%" height="26" fill="url(#cw)"/></svg>`;
+const IC={carro:'<path d="M3 13l2-6h14l2 6v5h-3v-2H6v2H3z"/>',pe:'<path d="M12 2.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 8h4l1 4 3 1.500-.8 1.700-4-1.700-.6 2L15 22h-2.300L10.500 17 9 22H6.800L9 13V10.500L7 12v3H5v-4z"/>',trem:'<path d="M6 3h12v13H6zM8 6v4h8V6zM7 17h3l-2 4H5zM14 17h3l2 4h-3z" fill-rule="evenodd"/>',bondinho:'<path d="M2 4l20 3v1.500l-9-1.300V10h6v9H5v-9h6V6.900L2 5.500zM7 12v3h10v-3z" fill-rule="evenodd"/>'};
+const ic=k=>`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${IC[k]}</svg>`;
+const q=encodeURIComponent,ver=l=>`https://www.google.com/maps/search/?api=1&query=${q(L[l].q)}`,
+ir=(a,b,m,w)=>`https://www.google.com/maps/dir/?api=1${a?'&origin='+q(L[a].q):''}&destination=${q(L[b].q)}&travelmode=${m}${w&&w.length?'&waypoints='+q(w.map(x=>L[x].q).join('|')):''}`;
+const emb=l=>CHAVE_MAPS?`https://www.google.com/maps/embed/v1/place?key=${CHAVE_MAPS}&language=pt-BR&q=${q(L[l].q)}`:`https://www.google.com/maps?q=${q(L[l].q)}&z=16&hl=pt-BR&output=embed`,
+embR=ks=>{const a=ks.map(k=>q(L[k].q));return CHAVE_MAPS?`https://www.google.com/maps/embed/v1/directions?key=${CHAVE_MAPS}&language=pt-BR&mode=driving&origin=${a[0]}&destination=${a[a.length-1]}${a.length>2?'&waypoints='+a.slice(1,-1).join('|'):''}`:`https://www.google.com/maps?saddr=${a[0]}&daddr=${a.slice(1).join('+to:')}&dirflg=d&hl=pt-BR&output=embed`},
+quadro=(u,t)=>`<iframe class="gm" src="${u}" title="${t}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+const ext='target="_blank" rel="noopener"',yt=v=>'https://www.youtube.com/watch?v='+V[v][0];
 
-      <section>
-        <a href="/sobre.html" class="call-to-action">Saiba Mais</a>
-        <a href="/contato.html" class="call-to-action">Entre em Contato</a>
-      </section>
-
-      <section class="skills">
-        <h2>Habilidades</h2>
-        <ul>
-          <li>HTML, CSS e JavaScript</li>
-          <li>React e Next.js</li>
-          <li>Ruby on Rails</li>
-          <li>PostgreSQL, MongoDB e Redis</li>
-          <li>Versionamento de código com Git</li>
-        </ul>
-      </section>
-    </div>
-    <footer>
-      <p>&copy; 2024 Pedro Muller Legnaghi. Todos os direitos reservados.</p>
-    </footer>
-  </body>
-</html>
+/* mapa */
+const X=o=>(o+43.36)*.9211e5,Y=a=>(-22.76-a)*1e5;
+const LAGOA=[[-22.9625,-43.2075],[-22.9638,-43.2035],[-22.9690,-43.2012],[-22.9745,-43.2022],[-22.9762,-43.1990],[-22.9785,-43.2010],[-22.9795,-43.2065],[-22.9810,-43.2110],[-22.9800,-43.2165],[-22.9760,-43.2190],[-22.9710,-43.2185],[-22.9672,-43.2150],[-22.9640,-43.2120]];
+const LG=(()=>{const p=LAGOA.map(([a,o])=>[X(o),Y(a)]),m=(a,b)=>((a[0]+b[0])/2).toFixed()+' '+((a[1]+b[1])/2).toFixed();return 'M'+m(p[p.length-1],p[0])+p.map((c,i)=>`Q${c[0].toFixed()} ${c[1].toFixed()} ${m(c,p[(i+1)%p.length])}`).join('')+'z'})();
+const ROT=[['Copacabana',-22.9685,-43.1890],['Ipanema',-22.9832,-43.2050],['Leblon',-22.9832,-43.2245],['Botafogo',-22.9490,-43.1850],['Flamengo',-22.9320,-43.1790],['Centro',-22.9060,-43.1850],['Urca',-22.9480,-43.1665],['Gávea',-22.9800,-43.2340],['Niterói',-22.8990,-43.1130],['Baía de Guanabara',-22.9190,-43.1460,1],['Oceano Atlântico',-22.9960,-43.1700,1],['Lagoa',-22.9712,-43.2100,1],['Ilha do Governador',-22.8020,-43.2080]];
+function mapa(ks,nome,dia,ord){
+ const pts=ks.map(k=>({k,x:X(L[k].lng),y:Y(L[k].lat)}));
+ let x0=Math.min(...pts.map(p=>p.x)),x1=Math.max(...pts.map(p=>p.x)),y0=Math.min(...pts.map(p=>p.y)),y1=Math.max(...pts.map(p=>p.y));
+ let w=Math.max(x1-x0,1500)*1.42,h=Math.max(y1-y0,1200)*1.42;const cx=(x0+x1)/2,cy=(y0+y1)/2;
+ if(w/h<1.15)w=h*1.15;else h=w/1.15;
+ x0=cx-w/2;y0=cy-h/2;const u=w/360,r=12.500*u;
+ for(const p of pts){p.a=p.x;p.b=p.y}
+ for(let t=0;t<120;t++)for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const A=pts[i],B=pts[j];let dx=B.a-A.a,dy=B.b-A.b,d=Math.hypot(dx,dy)||1;const f=(28*u-d)/2;if(f>0){A.a-=dx/d*f;A.b-=dy/d*f;B.a+=dx/d*f;B.b+=dy/d*f}}
+ const rot=ROT.map(([n,a,o,ag])=>({n,x:X(o),y:Y(a),ag})).filter(z=>{const hw=z.n.length*3.300*u;return z.x-hw>x0+4*u&&z.x+hw<x0+w-4*u&&z.y>y0+14*u&&z.y<y0+h-8*u&&pts.every(p=>Math.abs(p.a-z.x)>hw+r+2*u||Math.abs(p.b-z.y)>r+9*u)});
+ const rt=[];for(const z of [...rot].sort((a,b)=>(b.ag||0)-(a.ag||0)))if(rt.every(o=>Math.abs(o.x-z.x)>(o.n.length+z.n.length)*3.4*u||Math.abs(o.y-z.y)>15*u))rt.push(z);
+ const seq=(ord||ks).map(k=>pts.find(p=>p.k==k));
+ return `<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="${nome}"><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="var(--agua)"/><path d="${LAND}" fill="var(--terra)" stroke="#5d9db0" stroke-width="${u}"/><path d="${LG}" fill="var(--agua)" stroke="#5d9db0" stroke-width="${u}" stroke-linejoin="round"/>`
+ +rt.map(z=>`<text x="${z.x}" y="${z.y}" font-size="${12*u}" font-weight="600" text-anchor="middle" fill="${z.ag?'light-dark(#1f6f8a,#8fd0e6)':'var(--mut)'}">${z.n}</text>`).join('')
+ +(dia?`<path d="M${seq.map(p=>p.a.toFixed()+' '+p.b.toFixed()).join('L')}" fill="none" stroke="var(--link)" stroke-width="${2.200*u}" stroke-dasharray="${5*u} ${5*u}" stroke-linecap="round"/>`:'')
+ +pts.map((p,i)=>{const ap=p.k=='apt';return `<a href="#" data-go="${dia||''}|${p.k}" aria-label="${ap?'Apartamento':p.k}">${Math.hypot(p.a-p.x,p.b-p.y)>8*u?`<line x1="${p.a}" y1="${p.b}" x2="${p.x}" y2="${p.y}" stroke="var(--ink)" stroke-width="${1.500*u}"/><circle cx="${p.x}" cy="${p.y}" r="${3*u}" fill="var(--ink)"/>`:''}<circle cx="${p.a}" cy="${p.b}" r="${r}" fill="${ap?'#10222c':'#ff7a2f'}" stroke="#fff" stroke-width="${2*u}"/>`
+ +(ap?`<path transform="translate(${p.a} ${p.b}) scale(${u})" d="M-6.500 0L0-6L6.500 0H4.500V5.500H-4.500V0z" fill="#fff"/>`:`<text x="${p.a}" y="${p.b+4.800*u}" font-size="${14*u}" font-weight="700" text-anchor="middle" fill="#231000">${dia?i:['','1','2','3','4','5','6','7','8','9'][i]}</text>`)+'</a>'}).join('')+'</svg>';
+}
+const hojeId=()=>{const d=new Date();return d.getFullYear()==2027&&d.getMonth()==0?(D.find(x=>x.n==d.getDate())||{}).id:null};
+const falta=()=>{const d=new Date(),n=Math.round((new Date(2027,0,22)-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);return n>1?`Faltam ${n} dias.`:n==1?'É amanhã!':''};
+const calcadaTit=(k,t,p)=>`<header class="cab"><div class="w">${k?`<p class="q">${k}</p>`:''}<h1>${t}</h1><p>${p}</p></div></header>${onda}`;
+const GER=[['amanha','Museu do Amanhã','sab'],['sap','Sapucaí','sab'],['cri','Cristo Redentor','seg'],['jb','Jardim Botânico','dom'],['lag','Lagoa','seg'],['arp','Arpoador e Ipanema','dom'],['forte','Forte de Copacabana','qua'],['leme','Praia do Leme','sex'],['pao','Pão de Açúcar e Urca','ter']];
+const PG={
+inicio:()=>`<div class="hero"><div class="foto" style="border-radius:0;margin:0" data-f="capa" data-alt="Vista do Rio de Janeiro">${cena('capa')}</div>${onda}<div class="t"><div class="w"><h1>Nossa viagem ao Rio</h1><p>De 22 a 28 de janeiro de 2027. <span id="falta">${falta()}</span></p><p>Toque em um dia para ver os horários, o mapa, como chegar e a história de cada lugar.</p></div></div></div>
+<div class="w"><ol class="dias">${D.map(d=>`<li><a href="#${d.id}"><span class="n"><b>${d.n}</b>${d.x}</span><span><h3>${d.t}${hojeId()==d.id?'<span class="hoje">hoje</span>':''}</h3><p>${d.r}</p></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>`).join('')}</ol></div>
+<section class="sec areia"><div class="w"><h2>Onde fica cada coisa</h2><p>A casinha é o nosso apartamento, em Copacabana. Quase tudo está na zona sul, perto do mar. O Centro fica mais ao norte.</p><div class="mp" style="padding-top:6px"><div class="mapa">${mapa(['apt',...GER.map(x=>x[0])],'Mapa do Rio com os lugares da viagem')}</div><ul class="leg">${GER.map((x,i)=>`<li><a href="#${x[2]}"><span class="pin">${i+1}</span>${x[1]}</a></li>`).join('')}</ul></div></div></section>
+<section class="sec"><div class="w info"><div><h3>Apartamento</h3><p>${ENDERECO?ENDERECO+', Copacabana':'Copacabana, perto do Posto 4'}. Entrada na sexta, a partir das 15h.</p><a class="bt" ${ext} href="${ir('','apt','driving')}">${ENDERECO?'Ir para o apartamento':'Ir para o Posto 4'}</a></div><div><h3>Voos</h3><p>Chegada na sexta, 22, às 10h20. Volta na quinta, 28, às 11h. Os dois são no aeroporto do Galeão.</p></div><div><h3>Maleiro</h3><p>Av. Nossa Senhora de Copacabana, 1133, térreo, sala 112. De segunda a sexta, das 10h às 19h. Sábado, domingo e feriado, das 10h às 16h.</p><a class="lk" ${ext} href="${ver('mal')}">Ver no Google Maps</a></div></div></section>`,
+historia:()=>calcadaTit('','História do Rio','A cidade foi colônia, sede de um reino europeu, capital do Império e capital da República. Em cada época está indicado o que vamos visitar.')+`<div class="w">${E.map(([id,a,t,p,k])=>`<article class="era" id="${id}"><div class="a">${a}</div><div><h3>${t}</h3><p>${p}</p>${k.length?`<ul>${k.map(([d,i,n])=>`<li><a class="lk" href="#" data-st="${d}|${i}">${n}</a></li>`).join('')}</ul>`:''}</div></article>`).join('')}<p style="padding:20px 0"><a class="bt" ${ext} href="${yt('geral')}">Ver vídeo sobre a história da cidade</a></p></div>`,
+dicas:()=>calcadaTit('','Dicas','O que lembrar antes de sair e durante os passeios.')+`<div class="w dic">${DIC.map(([t,l])=>`<section><h2>${t}</h2><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('')}</div>`,
+videos:()=>calcadaTit('','Vídeos para ver antes','São nove vídeos, cada um ligado a um passeio. Abrem no YouTube.')+`<div class="w"><ul class="vid">${Object.keys(V).map(k=>`<li><a ${ext} href="${yt(k)}"><i></i><span><b>${V[k][1]}</b><span>${V[k][2]}. ${V[k][3]}.</span></span></a></li>`).join('')}</ul></div>`};
+const rotaApp=d=>{const k=d.ord||d.pins;return ir(k[0],k[k.length-1],'driving',k.slice(1,-1).slice(0,3))};
+function dia(d){
+ const i=D.indexOf(d),num=k=>d.pins.indexOf(k),pin=k=>{const n=num(k);return n<0?'':n==0?'<span class="pin a" aria-label="Apartamento"><svg viewBox="-9 -9 18 18" width="16" style="width:16px"><path d="M-7 0L0-7L7 0H5V6H-5V0z" fill="#fff"/></svg></span>':`<span class="pin">${n}</span>`};
+ return calcadaTit(`${d.x[0].toUpperCase()+d.x.slice(1)}${i<5?(d.x=='sábado'||d.x=='domingo'?'':'-feira'):'-feira'}, ${d.n} de janeiro`,d.t,d.r)+`<div class="w"><div class="mp"><div><div class="tabs"><button type="button" data-tab="g" aria-pressed="true">Google Maps</button><button type="button" data-tab="i" aria-pressed="false">Mapa ilustrado</button></div><div class="mapa" id="mg">${quadro(embR(d.ord||d.pins),'Rota do dia no Google Maps')}</div><div class="mapa" id="mi" hidden>${mapa(d.pins,'Mapa do dia: '+d.t,d.id,d.ord)}</div></div><div><p style="font-size:15.5px;margin:0 0 .4em">Toque em um lugar para vê-lo no mapa.</p><ul class="leg"><li><button type="button" data-gm="" aria-pressed="true"><span class="pin a">↝</span>Rota do dia</button></li>${d.pins.map(k=>`<li><button type="button" data-gm="${k}" aria-pressed="false">${pin(k)}${k=='apt'?'Apartamento':d.nm[k]}</button></li>`).join('')}</ul><a class="lk" id="abre" ${ext} href="${rotaApp(d)}">Abrir a rota no aplicativo</a>${d.obs?`<p style="font-size:15px;color:var(--mut);margin:.3em 0 0">${d.obs}</p>`:''}</div></div>
+${d.P.map((s,j)=>{const [md,tx,de]=s.m||[],desl=s.m?`<p class="desl">${ic(md)}<span>${tx}</span></p>`:'',mode=md=='pe'?'walking':'driving';
+ const bts=`<div class="bts"><button type="button" class="bt" data-ver="${s.l}" aria-expanded="false">Ver no mapa</button>${s.m&&md!='trem'&&md!='bondinho'&&de!=s.l?`<a class="bt s" ${ext} href="${ir(de,s.l,mode)}">Como chegar</a>`:''}</div>`;
+ const h=`<div class="h"><span class="hora">${s.h}</span>${s.c?pin(s.l):''}${s.g?`<span class="tag">${s.g}</span>`:''}</div>`;
+ if(!s.c)return `<section class="par m" id="${d.id}-${j}" data-l="${s.l}">${h}<h2>${s.t}</h2><p>${s.p}</p>${desl}${s.m&&de!=s.l&&md!='trem'?`<a class="lk" ${ext} href="${ir(de,s.l,mode)}">Ver a rota no Google Maps</a>`:''}</section>`;
+ return `<section class="par ${s.k?'g':''}" id="${d.id}-${j}" data-l="${s.l}" data-c>${h}<div><h2>${s.t}</h2>${desl}<div class="foto" ${s.f?`data-f="${s.f}" data-alt="${s.t}"`:''}>${cena(s.c)}</div>${s.f2?`<div class="foto" hidden data-f="${s.f2}" data-alt="${s.t}"></div>`:''}<p>${s.p}</p>${bts}</div>${s.k?`<aside class="hist"><h3>Por que vamos aqui</h3><p>${s.k[0]}</p><details><summary>Ler mais</summary><p>${s.k[1]}</p></details>${s.k[2]?`<a class="lk" href="#" data-era="${s.k[2]}">Época: ${E.find(e=>e[0]==s.k[2])[2]}</a>`:''}${s.k[3]?`<a class="lk" ${ext} href="${yt(s.k[3])}">Vídeo: ${V[s.k[3]][1]}</a>`:''}</aside>`:''}</section>`}).join('')}
+<div class="pn">${i?`<a class="bt s" href="#${D[i-1].id}">${D[i-1].s} ${D[i-1].n}</a>`:'<a class="bt s" href="#inicio">Início</a>'}${i<6?`<a class="bt" href="#${D[i+1].id}">Próximo: ${D[i+1].x}, ${D[i+1].n}</a>`:'<a class="bt" href="#inicio">Voltar ao início</a>'}</div></div>`}
+const app=document.getElementById('app'),MN=[['inicio','Início'],['historia','História'],['dicas','Dicas'],['videos','Vídeos']];
+let cur='',wk;
+/* foto principal dos artigos da Wikipédia, com autor e licença vindos do Wikimedia Commons */
+const api=async(h,p)=>(await fetch(`https://${h}/w/api.php?`+new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',...p}))).json();
+const texto=h=>{const d=new DOMParser().parseFromString(h||'','text/html');return d.body.textContent.trim().replace(/\s+/g,' ').slice(0,80)};
+const wiki=()=>wk||(wk=(async()=>{
+ const r=(await api('pt.wikipedia.org',{redirects:'1',prop:'pageimages',piprop:'name',pilimit:'50',pilicense:'free',titles:Object.values(WIKI).flat().join('|')})).query,m={};
+ for(const p of r.pages)if(p.pageimage)m[p.title]='File:'+p.pageimage.replace(/_/g,' ');
+ for(const k of [...(r.redirects||[]),...(r.normalized||[])].reverse())if(m[k.to])m[k.from]=m[k.to];
+ const esc={};for(const k in WIKI){const t=WIKI[k].find(x=>m[x]&&/\.(jpe?g|png|webp)$/i.test(m[x]));if(t)esc[k]=m[t]}
+ const fs=[...new Set(Object.values(esc))];if(!fs.length)return {};
+ const c=(await api('commons.wikimedia.org',{prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'960',iiextmetadatafilter:'Artist|LicenseShortName',titles:fs.join('|')})).query,inf={};
+ for(const p of c.pages)if(p.imageinfo)inf[p.title]=p.imageinfo[0];
+ const o={};for(const k in esc){const z=inf[esc[k]];if(z)o[k]={src:z.thumburl||z.url,pag:z.descriptionurl,cr:(texto(z.extmetadata?.Artist?.value)||'autor no link')+', '+(texto(z.extmetadata?.LicenseShortName?.value)||'licença no link')}}
+ return o})().catch(()=>({})));
+const poe=(el,src,cr,pag)=>new Promise(ok=>{const i=new Image();i.alt=el.dataset.alt;i.onload=()=>{if(!el.isConnected)return ok(true);el.hidden=false;el.append(i);if(cr){const p=document.createElement('p');p.className='cred';p.textContent='Foto: ';const a=document.createElement(pag?'a':'span');if(pag){a.href=pag;a.target='_blank';a.rel='noopener'}a.textContent=cr+(pag?', via Wikimedia Commons':'');p.append(a);el.after(p)}ok(true)};i.onerror=()=>ok(false);i.src=src});
+function fotos(){for(const el of app.querySelectorAll('[data-f]')){const f=el.dataset.f;poe(el,`fotos/${f}.jpg`,CREDITOS[f]).then(async ok=>{if(!ok){const w=(await wiki())[f];if(w)poe(el,w.src,w.cr,w.pag)}})}}
+function mapaG(k){const d=D.find(x=>x.id==cur);document.getElementById('mg').innerHTML=k?quadro(emb(k),'Google Maps: '+(d.nm[k]||'Apartamento')):quadro(embR(d.ord||d.pins),'Rota do dia no Google Maps');aba('g');
+ for(const b of app.querySelectorAll('[data-gm]'))b.setAttribute('aria-pressed',b.dataset.gm==k);const a=document.getElementById('abre');a.href=k?ver(k):rotaApp(d);a.textContent=k?'Abrir este lugar no aplicativo':'Abrir a rota no aplicativo'}
+function aba(t){document.getElementById('mg').hidden=t!='g';document.getElementById('mi').hidden=t!='i';for(const b of app.querySelectorAll('[data-tab]'))b.setAttribute('aria-pressed',b.dataset.tab==t)}
+function mostra(id,alvo){
+ const d=D.find(x=>x.id==id);if(!d&&!PG[id])id='inicio';
+ if(id!=cur){gi=0;app.innerHTML=d?dia(d):PG[id]();cur=id;
+ document.getElementById('n1').innerHTML=MN.map(([k,t])=>`<a href="#${k}" ${k==id?'aria-current="page"':''}>${t}</a>`).join('');
+ document.getElementById('n2').innerHTML=D.map(x=>`<a href="#${x.id}" ${x.id==id?'aria-current="page"':''} aria-label="${x.x}, ${x.n}">${x.s}<b>${x.n}</b></a>`).join('');}
+ if(!app.dataset.k||app.dataset.k!=id){app.dataset.k=id;fotos()}
+ const e=alvo&&document.getElementById(alvo);if(e)e.scrollIntoView();else scrollTo(0,0);
+}
+let pend=null;
+const vai=(id,alvo)=>{if(location.hash=='#'+id||cur==id)mostra(id,alvo);else{pend=alvo;location.hash=id}};
+addEventListener('hashchange',()=>{const a=pend;pend=null;mostra(location.hash.slice(1)||'inicio',a)});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-tab],[data-gm],[data-ver]');
+ if(b){const x=b.dataset;if('tab' in x)aba(x.tab);else if('gm' in x)mapaG(x.gm);else{const bt=b.parentNode,n=bt.nextElementSibling,ab=n&&n.classList.contains('gx');if(ab)n.remove();else bt.insertAdjacentHTML('afterend',`<div class="gx">${quadro(emb(x.ver),'Google Maps')}<div style="padding:0 14px"><a class="lk" ${ext} href="${ver(x.ver)}">Abrir no aplicativo do Google Maps</a></div></div>`);b.setAttribute('aria-expanded',!ab);b.textContent=ab?'Ver no mapa':'Fechar mapa'}return}
+ const a=e.target.closest('[data-go],[data-st],[data-era]');if(!a){const n=e.target.closest('a[href^="#"]');if(n&&n.getAttribute('href')=='#'+cur){e.preventDefault();scrollTo(0,0)}return}
+ e.preventDefault();const {go,st,era}=a.dataset;
+ if(era)vai('historia',era);else if(st){const [d,i]=st.split('|');vai(d,d+'-'+i)}
+ else{const [d,k]=go.split('|');if(!d){const z=GER.find(x=>x[0]==k);if(z)vai(z[2],'');return}const t=document.querySelector(`[data-c][data-l="${k}"]`)||document.querySelector(`[data-l="${k}"]`);if(t)t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
+mostra(location.hash.slice(1)||hojeId()||'inicio');
+}
+</script></body></html>
